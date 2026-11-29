@@ -6,7 +6,7 @@ permalink: /data/merchants
 
 # Merchants
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.1
+GENERATED FOR TNI VERSION 0.14.2
 
 - TOC
 {:toc}
@@ -2525,6 +2525,18 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 500px racks.  
    Uses DC power.  
    17-day device warranty.  
+- **[haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr8)**  
+  **Listing Starts** day 5  
+  **Price:** $1150  
+  **Warranty:** 24 days  
+  **Description:**  
+   8-port network router which supports SFP modules.  
+   Handles up to 120 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 57W.  
+   Mountable on 630px racks.  
+   Allows VLAN subinterfaces.  
+   24-day device warranty.  
 - **[haS vS16<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs16)**  
   **Listing Starts** day 10  
   **Price:** $998  
@@ -2561,49 +2573,110 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
   **Description:**  
    Compatible with an SFP port to work as a fiber port  
    Not rack mountable.  
-- **[WaP W1<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaP W1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaP W1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-w1)**  
+- **[waP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-s1)**  
   **Listing Starts** day 0  
   **Price:** $220  
-  **Warranty:** 7 days  
+  **Warranty:** 14 days  
   **Description:**  
    Wireless access point.   
      
-   Connects adapters with the same SSID. Transmits each packet on its configured channels.  
+   Connects adapters with the same SSID. Receives and transmits each packet on all its configured channels.  
    Handles up to 15 traversals per tick.  
    CPU cycles 1 tick every 2.0 seconds.  
    Power consumption: 13W.  
    Not rack mountable.  
    Wireless connectivity is blocked by dense rebar in the tower floor.  
-   7-day device warranty.  
+   14-day device warranty.  
 - **Wireless Adapter**  
   **Listing Starts** day 0  
   **Price:** $25  
   **Description:**  
    Connect to an access point's SSID in range. It transmits and receives on its own channel only.  
-- **[WaC W1<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaC W1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaC W1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wac-w1)**  
+- **[wdC c1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wdc-c1)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 14 days  
   **Description:**  
-   Wireless adapter configurator which sets the SSID and channels of the wireless adapter with broadcast.  
+   Wireless device configurator which sets the SSID and channels of the wireless devices.  
    Handles up to 15 traversals per tick.  
    CPU cycles 1 tick every 2.0 seconds.  
    Power consumption: 13W.  
    Mountable on 500px racks.  
    14-day device warranty.  
-- **[WaR r4<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaR r4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaR r4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#war-r4)**  
+- **[waP R4<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-r4)**  
   **Listing Starts** day 0  
   **Price:** $420  
   **Warranty:** 14 days  
   **Description:**  
    Wireless access point supporting routing.  
      
-   Connects adapters with the same SSID. Transmits each packet on its configured channels.  
+   Connects adapters with the same SSID. Receives and transmits each packet on all its configured channels.  
    Handles up to 24 traversals per tick.  
    CPU cycles 1 tick every 2.0 seconds.  
    Power consumption: 13W.  
    Not rack mountable.  
    Wireless connectivity is blocked by dense rebar in the tower floor.  
+   14-day device warranty.  
+- **[wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s1)**  
+  **Listing Starts** day 0  
+  **Price:** $750  
+  **Warranty:** 14 days  
+  **Description:**  
+   Interfloor wireless beam point that connects access points within range.  
+   Handles up to 18 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 13W.  
+   Not rack mountable.  
+   Receives and transmits to one floor above and below with beam point technology.  
+   14-day device warranty.  
+- **[wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s2)**  
+  **Listing Starts** day 0  
+  **Price:** $1240  
+  **Warranty:** 14 days  
+  **Description:**  
+   Interfloor wireless beam point that connects access points within range.  
+   Handles up to 18 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 13W.  
+   Not rack mountable.  
+   Receives and transmits wirelessly to two floor above and below with beam point technology.  
+   14-day device warranty.  
+- **[wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r1)**  
+  **Listing Starts** day 0  
+  **Price:** $820  
+  **Warranty:** 14 days  
+  **Description:**  
+   Interfloor wireless beam point that connects access points within range.  
+     
+   Supports routing.  
+   Handles up to 36 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 13W.  
+   Not rack mountable.  
+   Receives and transmits to one floor above and below with beam point technology.  
+   14-day device warranty.  
+- **[wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r2)**  
+  **Listing Starts** day 0  
+  **Price:** $1380  
+  **Warranty:** 14 days  
+  **Description:**  
+   Interfloor wireless beam point that connects access points within range.  
+     
+   Supports routing.  
+   Handles up to 36 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 13W.  
+   Not rack mountable.  
+   Receives and transmits to two floor above and below with beam point technology.  
+   14-day device warranty.  
+- **[Spectrum Analyzer<img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#spectrum-analyzer)**  
+  **Listing Starts** day 0  
+  **Price:** $500  
+  **Warranty:** 14 days  
+  **Description:**  
+   A spectrum meter to observe the wireless packets on different channels and SSID.  
+   Not rack mountable.  
+   Shows the interfloor coverage of wbP devices and wireless collisions when two devices transmit on the same channel at the same time.  
    14-day device warranty.  
   
   

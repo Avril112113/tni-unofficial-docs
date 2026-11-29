@@ -6,7 +6,7 @@ permalink: /data/traffic_types
 
 # Traffic Types
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.1
+GENERATED FOR TNI VERSION 0.14.2
 
 `#` represents any number between 0-9  
   

@@ -6,7 +6,7 @@ permalink: /data/locations
 
 # Locations / Floors
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.1
+GENERATED FOR TNI VERSION 0.14.2
 
 **NOTE:**  
 Many floors/locations are not listed here due to irrelevance.  
@@ -534,6 +534,15 @@ This residential floor consists of low bandwidth users only
 **User Group:** (none) OR ([R&D Engineer](users.md/#r&d-engineer), [Grid Officer](users.md/#grid-officer)) OR ([Night Technician](users.md/#night-technician)) OR ([Night Grid Officer](users.md/#night-grid-officer), [Customer Officer](users.md/#customer-officer))  
 **User Group:** ([HR Officer](users.md/#hr-officer)) OR (none)  
 **Max Inter-User Distance:** 5794px  
+  
+## Tenabolt Office  
+**User Count:** 0 - 5  
+**Guaranteed Users:**   
+**User Group:** ([HR Officer](users.md/#hr-officer)) OR (none)  
+**User Group:** ([HR Officer](users.md/#hr-officer)) OR (none)  
+**User Group:** ([HR Officer](users.md/#hr-officer)) OR (none)  
+**User Group:** (none) OR ([R&D Engineer](users.md/#r&d-engineer), [Grid Officer](users.md/#grid-officer)) OR ([Night Technician](users.md/#night-technician)) OR ([Night Grid Officer](users.md/#night-grid-officer), [Customer Officer](users.md/#customer-officer))  
+**Max Inter-User Distance:** 11910px  
   
 ## Tenabolt Office  
 **User Count:** 0 - 4  

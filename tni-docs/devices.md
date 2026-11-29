@@ -6,7 +6,7 @@ permalink: /data/devices
 
 # Devices
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.1
+GENERATED FOR TNI VERSION 0.14.2
 
 - TOC
 {:toc}
@@ -969,6 +969,22 @@ Mountable on 930px racks.
 Allows VLAN subinterfaces.  
   
   
+## haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `5` **MEM:** `2` **SIZE:** `6` **BW/t:** `120` **Watts:** 57w  
+**Base Price:** $1150 **Base Warranty:** 24.0 days   
+**Port Counts:** 8x `FIBER_OPTIC_SC`, 1x `B_3PIN`  
+**Hardware Class:** `NETWORK_ROUTER`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [vrout3](programs.md/#vrout3)  
+**Description:**  
+8-port network router which supports SFP modules.  
+Handles up to 120 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 57W.  
+Mountable on 630px racks.  
+Allows VLAN subinterfaces.  
+  
+  
 ## haS vS16<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `2` **MEM:** `2` **SIZE:** `2` **BW/t:** `384` **Watts:** 42w  
 **Base Price:** $998 **Base Warranty:** 28.0 days   
@@ -1620,6 +1636,18 @@ Power consumption: 12W.
 Not rack mountable.  
   
   
+## Spectrum Analyzer<img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `0` **MEM:** `0` **SIZE:** `0` **BW/t:** `1` **Watts:** 111w  
+**Base Price:** $500 **Base Warranty:** 14.0 days   
+**Port Counts:** 1x `DC_JACK`  
+**Hardware Class:** `DISPLAY_MONITOR`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Description:**  
+A spectrum meter to observe the wireless packets on different channels and SSID.  
+Not rack mountable.  
+Shows the interfloor coverage of wbP devices and wireless collisions when two devices transmit on the same channel at the same time.  
+  
+  
 ## Surveyor Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Surveyor Monitor.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Surveyor Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `0` **MEM:** `0` **SIZE:** `0` **BW/t:** `1` **Watts:** 13w  
 **Base Price:** $1 **Base Warranty:** 14.0 days   
@@ -1737,39 +1765,7 @@ Extra monitor displaying visitor count by domain name, available for sale.
 Not rack mountable.  
   
   
-## WaC W1<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaC W1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaC W1.webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `1` **MEM:** `1` **SIZE:** `1` **BW/t:** `15` **Watts:** 13w  
-**Base Price:** $100 **Base Warranty:** 14.0 days   
-**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
-**Hardware Class:** `DEFAULT`  
-**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
-**Description:**  
-Wireless adapter configurator which sets the SSID and channels of the wireless adapter with broadcast.  
-Handles up to 15 traversals per tick.  
-CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: 13W.  
-Mountable on 500px racks.  
-  
-  
-## WaP W1<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaP W1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaP W1.webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 13w  
-**Base Price:** $220 **Base Warranty:** 7.0 days   
-**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
-**Hardware Class:** `WIFI_ACCESS_POINT`  
-**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
-**Installed Programs:** [wapbin](programs.md/#wapbin)  
-**Description:**  
-Wireless access point.   
-  
-Connects adapters with the same SSID. Transmits each packet on its configured channels.  
-Handles up to 15 traversals per tick.  
-CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: 13W.  
-Not rack mountable.  
-Wireless connectivity is blocked by dense rebar in the tower floor.  
-  
-  
-## WaR r4<img src="{{ site.baseurl }}/tni-docs/assets/devices/WaR r4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/WaR r4.webp" style="max-height: 25vh;" /></wa-tooltip>  
+## waP R4<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `24` **Watts:** 13w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
@@ -1779,12 +1775,168 @@ Wireless connectivity is blocked by dense rebar in the tower floor.
 **Description:**  
 Wireless access point supporting routing.  
   
-Connects adapters with the same SSID. Transmits each packet on its configured channels.  
+Connects adapters with the same SSID. Receives and transmits each packet on all its configured channels.  
 Handles up to 24 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
 Power consumption: 13W.  
 Not rack mountable.  
 Wireless connectivity is blocked by dense rebar in the tower floor.  
+  
+  
+## waP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 13w  
+**Base Price:** $220 **Base Warranty:** 14.0 days   
+**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `WIFI_ACCESS_POINT`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [wapbin](programs.md/#wapbin)  
+**Description:**  
+Wireless access point.   
+  
+Connects adapters with the same SSID. Receives and transmits each packet on all its configured channels.  
+Handles up to 15 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Not rack mountable.  
+Wireless connectivity is blocked by dense rebar in the tower floor.  
+  
+  
+## wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `36` **Watts:** 13w  
+**Base Price:** $820 **Base Warranty:** 14.0 days   
+**Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `WIRELESS_ROUTER`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
+**Description:**  
+Interfloor wireless beam point that connects access points within range.  
+  
+Supports routing.  
+Handles up to 36 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Not rack mountable.  
+Receives and transmits to one floor above and below with beam point technology.  
+  
+  
+## wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
+**Base Price:** $420 **Base Warranty:** 14.0 days   
+**Port Counts:** 3x `RJ45`  
+**Hardware Class:** `WIRELESS_ROUTER`  
+**Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
+**Description:**  
+Wall mounted wireless access point supporting routing  
+Handles up to 18 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: {power}W.  
+Not rack mountable.  
+  
+  
+## wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `36` **Watts:** 13w  
+**Base Price:** $1380 **Base Warranty:** 14.0 days   
+**Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `WIRELESS_ROUTER`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
+**Description:**  
+Interfloor wireless beam point that connects access points within range.  
+  
+Supports routing.  
+Handles up to 36 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Not rack mountable.  
+Receives and transmits to two floor above and below with beam point technology.  
+  
+  
+## wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
+**Base Price:** $420 **Base Warranty:** 14.0 days   
+**Port Counts:** 3x `RJ45`  
+**Hardware Class:** `WIRELESS_ROUTER`  
+**Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
+**Description:**  
+Wall mounted wireless access point supporting routing  
+Handles up to 18 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: {power}W.  
+Not rack mountable.  
+  
+  
+## wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 13w  
+**Base Price:** $750 **Base Warranty:** 14.0 days   
+**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `WIFI_ACCESS_POINT`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [wapbin](programs.md/#wapbin)  
+**Description:**  
+Interfloor wireless beam point that connects access points within range.  
+Handles up to 18 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Not rack mountable.  
+Receives and transmits to one floor above and below with beam point technology.  
+  
+  
+## wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 0w  
+**Base Price:** $220 **Base Warranty:** 7.0 days   
+**Port Counts:** 1x `RJ45`  
+**Hardware Class:** `WIFI_ACCESS_POINT`  
+**Installed Programs:** [wapbin](programs.md/#wapbin)  
+**Description:**  
+Wall mounted wireless access point  
+Handles up to 18 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: {power}W.  
+Not rack mountable.  
+  
+  
+## wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 13w  
+**Base Price:** $1240 **Base Warranty:** 14.0 days   
+**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `WIFI_ACCESS_POINT`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [wapbin](programs.md/#wapbin)  
+**Description:**  
+Interfloor wireless beam point that connects access points within range.  
+Handles up to 18 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Not rack mountable.  
+Receives and transmits wirelessly to two floor above and below with beam point technology.  
+  
+  
+## wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 0w  
+**Base Price:** $220 **Base Warranty:** 7.0 days   
+**Port Counts:** 1x `RJ45`  
+**Hardware Class:** `WIFI_ACCESS_POINT`  
+**Installed Programs:** [wapbin](programs.md/#wapbin)  
+**Description:**  
+Wall mounted wireless access point  
+Handles up to 15 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: {power}W.  
+Not rack mountable.  
+  
+  
+## wdC c1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `1` **MEM:** `1` **SIZE:** `1` **BW/t:** `15` **Watts:** 13w  
+**Base Price:** $100 **Base Warranty:** 14.0 days   
+**Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**Hardware Class:** `DEFAULT`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Description:**  
+Wireless device configurator which sets the SSID and channels of the wireless devices.  
+Handles up to 15 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 13W.  
+Mountable on 500px racks.  
   
   
 ## Zodianet Beam Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" style="max-height: 25vh;" /></wa-tooltip>  

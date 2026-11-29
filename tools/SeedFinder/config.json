@@ -59,7 +59,7 @@
 			]
 		},
 		{
-			"game_versions": ["0.14.1"],
+			"game_versions": ["0.14.1", "0.14.2"],
 			"revision": 1,
 			"pack": "proposals/packs/standard.tscn",
 			"known": [
@@ -74,7 +74,7 @@
 			]
 		},
 		{
-			"game_versions": ["0.14.1"],
+			"game_versions": ["0.14.1", "0.14.2"],
 			"revision": 1,
 			"pack": "proposals/packs/company_datacenter.tscn",
 			"known": [

@@ -6,7 +6,7 @@ permalink: /data/proposals/Tenabolt Prometheus
 
 # Proposals for Tenabolt Prometheus
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.1
+GENERATED FOR TNI VERSION 0.14.2
 
 - TOC
 {:toc}
@@ -20,6 +20,16 @@ GENERATED FOR TNI VERSION 0.14.1
 Request for a new company floor  
   
   
+## Request more printers  
+**Price:** ?  
+**Unlock day:** 3  
+**Lore:** Need more printers?  
+**Description:**  
+Request for a new company floor with more printers  
+**Unlock Description:**  
+Available from day 3.  
+  
+  
 ## New company floor #5  
 **Price:** ?  
 **Unlock day:** 5  
@@ -31,6 +41,17 @@ Request for a new company floor
 Will automatically appear on day 5.  
   
   
+## Request more printers #6  
+**Price:** ?  
+**Unlock day:** 6  
+**Always on day:** 6  
+**Lore:** Need more printers?  
+**Description:**  
+Request for a new company floor with more printers  
+**Unlock Description:**  
+Will automatically appear on day 6.  
+  
+  
 ## New company floor #10  
 **Price:** ?  
 **Unlock day:** 10  
@@ -40,6 +61,83 @@ Will automatically appear on day 5.
 Request for a new company floor  
 **Unlock Description:**  
 Will automatically appear on day 10.  
+  
+  
+## Request more printers #12  
+**Price:** ?  
+**Unlock day:** 12  
+**Always on day:** 12  
+**Lore:** Need more printers?  
+**Description:**  
+Request for a new company floor with more printers  
+**Unlock Description:**  
+Will automatically appear on day 12.  
+  
+  
+## New company floor #15  
+**Price:** ?  
+**Unlock day:** 15  
+**Always on day:** 15  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 15.  
+  
+  
+## New company floor #20  
+**Price:** ?  
+**Unlock day:** 20  
+**Always on day:** 20  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 20.  
+  
+  
+## New company floor #25  
+**Price:** ?  
+**Unlock day:** 25  
+**Always on day:** 25  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 25.  
+  
+  
+## New company floor #30  
+**Price:** ?  
+**Unlock day:** 30  
+**Always on day:** 30  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 30.  
+  
+  
+## New company floor #35  
+**Price:** ?  
+**Unlock day:** 35  
+**Always on day:** 35  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 35.  
+  
+  
+## New company floor #40  
+**Price:** ?  
+**Unlock day:** 40  
+**Always on day:** 40  
+**Lore:** Expand your office with a new floor. Giving you more space to place servers, switches, and other equipment.  
+**Description:**  
+Request for a new company floor  
+**Unlock Description:**  
+Will automatically appear on day 40.  
   
   
 ## Support the Cabler's Union  
