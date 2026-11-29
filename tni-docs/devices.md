@@ -1769,6 +1769,7 @@ Not rack mountable.
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `24` **Watts:** 13w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px  
 **Hardware Class:** `WIRELESS_ROUTER`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
@@ -1787,6 +1788,7 @@ Wireless connectivity is blocked by dense rebar in the tower floor.
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 13w  
 **Base Price:** $220 **Base Warranty:** 14.0 days   
 **Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px  
 **Hardware Class:** `WIFI_ACCESS_POINT`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wapbin](programs.md/#wapbin)  
@@ -1805,6 +1807,7 @@ Wireless connectivity is blocked by dense rebar in the tower floor.
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `36` **Watts:** 13w  
 **Base Price:** $820 **Base Warranty:** 14.0 days   
 **Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
 **Hardware Class:** `WIRELESS_ROUTER`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
@@ -1823,6 +1826,7 @@ Receives and transmits to one floor above and below with beam point technology.
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
 **Hardware Class:** `WIRELESS_ROUTER`  
 **Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
 **Description:**  
@@ -1837,6 +1841,7 @@ Not rack mountable.
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `36` **Watts:** 13w  
 **Base Price:** $1380 **Base Warranty:** 14.0 days   
 **Port Counts:** 4x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
 **Hardware Class:** `WIRELESS_ROUTER`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
@@ -1855,6 +1860,7 @@ Receives and transmits to two floor above and below with beam point technology.
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
 **Hardware Class:** `WIRELESS_ROUTER`  
 **Installed Programs:** [wrtkernel](programs.md/#wrtkernel)  
 **Description:**  
@@ -1869,6 +1875,7 @@ Not rack mountable.
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 13w  
 **Base Price:** $750 **Base Warranty:** 14.0 days   
 **Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
 **Hardware Class:** `WIFI_ACCESS_POINT`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wapbin](programs.md/#wapbin)  
@@ -1885,6 +1892,7 @@ Receives and transmits to one floor above and below with beam point technology.
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
 **Hardware Class:** `WIFI_ACCESS_POINT`  
 **Installed Programs:** [wapbin](programs.md/#wapbin)  
 **Description:**  
@@ -1899,6 +1907,7 @@ Not rack mountable.
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 13w  
 **Base Price:** $1240 **Base Warranty:** 14.0 days   
 **Port Counts:** 1x `RJ45`, 1x `B_3PIN`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
 **Hardware Class:** `WIFI_ACCESS_POINT`  
 **Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
 **Installed Programs:** [wapbin](programs.md/#wapbin)  
@@ -1915,6 +1924,7 @@ Receives and transmits wirelessly to two floor above and below with beam point t
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 0w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  
+**WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
 **Hardware Class:** `WIFI_ACCESS_POINT`  
 **Installed Programs:** [wapbin](programs.md/#wapbin)  
 **Description:**  
