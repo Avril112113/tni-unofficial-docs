@@ -1822,7 +1822,7 @@ Not rack mountable.
 Receives and transmits to one floor above and below with beam point technology.  
   
   
-## wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+## wbP R1 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
@@ -1856,7 +1856,7 @@ Not rack mountable.
 Receives and transmits to two floor above and below with beam point technology.  
   
   
-## wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+## wbP R2 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
@@ -1888,7 +1888,7 @@ Not rack mountable.
 Receives and transmits to one floor above and below with beam point technology.  
   
   
-## wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>  
+## wbP S1 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 0w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  
@@ -1920,7 +1920,7 @@ Not rack mountable.
 Receives and transmits wirelessly to two floor above and below with beam point technology.  
   
   
-## wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>  
+## wbP S2 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
 **CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 0w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  

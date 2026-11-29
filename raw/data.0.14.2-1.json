@@ -44708,6 +44708,9 @@
 			},
 			"WifiInterfloorAccessPoint": {
 				"floor_reach": 1
+			},
+			"WirelessWallInterfloorAccessPoint": {
+
 			}
 		},
 		"standardized_units/wifi/wbp_r2.tscn": {
@@ -44878,6 +44881,9 @@
 			},
 			"WifiInterfloorAccessPoint": {
 				"floor_reach": 2
+			},
+			"WirelessWallInterfloorAccessPoint": {
+
 			}
 		},
 		"standardized_units/wifi/wbp_s1.tscn": {
@@ -45008,6 +45014,9 @@
 			},
 			"WifiInterfloorAccessPoint": {
 				"floor_reach": 1
+			},
+			"WirelessWallInterfloorAccessPoint": {
+
 			}
 		},
 		"standardized_units/wifi/wbp_s2.tscn": {
@@ -45138,6 +45147,9 @@
 			},
 			"WifiInterfloorAccessPoint": {
 				"floor_reach": 2
+			},
+			"WirelessWallInterfloorAccessPoint": {
+
 			}
 		},
 		"standardized_units/wifi/wireless_device_configurator.tscn": {

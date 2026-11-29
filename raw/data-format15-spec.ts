@@ -243,6 +243,7 @@ export interface TniJsonDevice {
 	power_controller?: TniJsonDevicePowerController,
 	WifiAccessPoint?: TniJsonDeviceWifiAccessPoint,
 	WifiInterfloorAccessPoint?: TniJsonDeviceWifiInterfloorAccessPoint,
+	WirelessWallInterfloorAccessPoint?: TniJsonDeviceWirelessWallInterfloorAccessPoint,
 	WifiConfigurator?: TniJsonDeviceWifiConfigurator,
 }
 export interface TniJsonDeviceLogicController {
@@ -279,6 +280,8 @@ export interface TniJsonDeviceWifiAccessPoint {
 }
 export interface TniJsonDeviceWifiInterfloorAccessPoint {
 	floor_reach: integer,
+}
+export interface TniJsonDeviceWirelessWallInterfloorAccessPoint {
 }
 export interface TniJsonDeviceWifiConfigurator {
 }
