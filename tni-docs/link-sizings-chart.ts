@@ -81,7 +81,7 @@ if (!ctx) {
 							// Returning an array renders each element on a new line in the tooltip
 							return [
 								`${label}:`,
-								`• Daily Cost per BW: ${usdFormatter.format(point.y)}`,
+								`• Cost per BW: ${usdFormatter.format(point.y)} / day`,
 								`• Daily Upkeep: ${usdFormatter.format(point.dailyCost)} / day`,
 								`• Setup Upkeep: ${usdFormatter.format(point.setupCost)}`,
 							];
