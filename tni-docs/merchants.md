@@ -6,7 +6,7 @@ permalink: /data/merchants
 
 # Merchants
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.2
+GENERATED FOR TNI VERSION 0.14.3
 
 - TOC
 {:toc}
@@ -217,6 +217,24 @@ We're listing our mobility racks (a.k.a. trolleys) and whiteboard here on the DM
   **Price:** $10  
   **Description:**  
    Used as shelf piece of mounting racks  
+   Mountable on 930px racks.  
+- **Rack Bracket 2U (630px)**  
+  **Listing Starts** day 0  
+  **Price:** $50  
+  **Description:**  
+   Mount 2U 500px device in a 630px rack.  
+   Mountable on 630px racks.  
+- **Rack Bracket 2U (930px)**  
+  **Listing Starts** day 0  
+  **Price:** $0  
+  **Description:**  
+   Mounts 2U 630px device in a 930px rack.  
+   Mountable on 930px racks.  
+- **Rack Bracket 2U Dual (930px)**  
+  **Listing Starts** day 0  
+  **Price:** $0  
+  **Description:**  
+   Double mounts two 2U 500px devices in a 930px rack.  
    Mountable on 930px racks.  
 - **Whiteboard**  
   **Listing Starts** day 0  
@@ -1742,6 +1760,12 @@ Our power appliances are certified quality with good warrany coverage.
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
+- **[Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#surgable-tenabolt-expander-1-5)**  
+  **Listing Starts** day 0  
+  **Price:** $200  
+  **Description:**  
+   Surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
+   Not rack mountable.  
 - **[Tenabolt Expander 1-10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-10)**  
   **Listing Starts** day 0  
   **Price:** $280  
@@ -1832,17 +1856,35 @@ Our power appliances are certified quality with good warrany coverage.
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 500px racks.  
+- **[Mountable Surgable Tenabolt Expander 2-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-2-3)**  
+  **Listing Starts** day 0  
+  **Price:** $280  
+  **Description:**  
+   Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
+   Mountable on 500px racks.  
 - **[Mountable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 630px racks.  
+- **[Mountable Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-5)**  
+  **Listing Starts** day 0  
+  **Price:** $300  
+  **Description:**  
+   Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
+   Mountable on 630px racks.  
 - **[Mountable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-7)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
+   Mountable on 930px racks.  
+- **[Mountable Surgable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-7)**  
+  **Listing Starts** day 0  
+  **Price:** $300  
+  **Description:**  
+   Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 930px racks.  
 - **[Mountable Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-ups2e)**  
   **Listing Starts** day 0  
@@ -2525,15 +2567,27 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 500px racks.  
    Uses DC power.  
    17-day device warranty.  
+- **[haS vS8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs8)**  
+  **Listing Starts** day 5  
+  **Price:** $630  
+  **Warranty:** 21 days  
+  **Description:**  
+   8-port network switch which supports SFP modules.  
+   Handles up to 134 traversals per tick.  
+   CPU cycles 1 tick every 2.0 seconds.  
+   Power consumption: 24W.  
+   Mountable on 630px racks.  
+   Supports VLAN port tagging.  
+   21-day device warranty.  
 - **[haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr8)**  
   **Listing Starts** day 5  
   **Price:** $1150  
   **Warranty:** 24 days  
   **Description:**  
    8-port network router which supports SFP modules.  
-   Handles up to 120 traversals per tick.  
+   Handles up to 144 traversals per tick.  
    CPU cycles 1 tick every 2.0 seconds.  
-   Power consumption: 57W.  
+   Power consumption: 69W.  
    Mountable on 630px racks.  
    Allows VLAN subinterfaces.  
    24-day device warranty.  

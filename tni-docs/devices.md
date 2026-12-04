@@ -6,7 +6,7 @@ permalink: /data/devices
 
 # Devices
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.2
+GENERATED FOR TNI VERSION 0.14.3
 
 - TOC
 {:toc}
@@ -970,7 +970,7 @@ Allows VLAN subinterfaces.
   
   
 ## haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `5` **MEM:** `2` **SIZE:** `6` **BW/t:** `120` **Watts:** 57w  
+**CPU:** `5` **MEM:** `2` **SIZE:** `6` **BW/t:** `144` **Watts:** 69w  
 **Base Price:** $1150 **Base Warranty:** 24.0 days   
 **Port Counts:** 8x `FIBER_OPTIC_SC`, 1x `B_3PIN`  
 **Hardware Class:** `NETWORK_ROUTER`  
@@ -978,9 +978,9 @@ Allows VLAN subinterfaces.
 **Installed Programs:** [vrout3](programs.md/#vrout3)  
 **Description:**  
 8-port network router which supports SFP modules.  
-Handles up to 120 traversals per tick.  
+Handles up to 144 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: 57W.  
+Power consumption: 69W.  
 Mountable on 630px racks.  
 Allows VLAN subinterfaces.  
   
@@ -998,6 +998,22 @@ Handles up to 384 traversals per tick.
 CPU cycles 1 tick every 2.0 seconds.  
 Power consumption: 42W.  
 Mountable on 930px racks.  
+Supports VLAN port tagging.  
+  
+  
+## haS vS8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" style="max-height: 25vh;" /></wa-tooltip>  
+**CPU:** `2` **MEM:** `2` **SIZE:** `2` **BW/t:** `134` **Watts:** 24w  
+**Base Price:** $630 **Base Warranty:** 21.0 days   
+**Port Counts:** 8x `FIBER_OPTIC_SC`, 1x `B_3PIN`  
+**Hardware Class:** `NETWORK_SWITCH`  
+**Merchants:** [Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>](merchants.md/#ubitoq-ltd)  
+**Installed Programs:** [vlanfirm](programs.md/#vlanfirm)  
+**Description:**  
+8-port network switch which supports SFP modules.  
+Handles up to 134 traversals per tick.  
+CPU cycles 1 tick every 2.0 seconds.  
+Power consumption: 24W.  
+Mountable on 630px racks.  
 Supports VLAN port tagging.  
   
   
@@ -1823,7 +1839,7 @@ Receives and transmits to one floor above and below with beam point technology.
   
   
 ## wbP R1 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 13w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
 **WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
@@ -1833,7 +1849,7 @@ Receives and transmits to one floor above and below with beam point technology.
 Wall mounted wireless access point supporting routing  
 Handles up to 18 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: {power}W.  
+Power consumption: 13W.  
 Not rack mountable.  
   
   
@@ -1857,7 +1873,7 @@ Receives and transmits to two floor above and below with beam point technology.
   
   
 ## wbP R2 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 0w  
+**CPU:** `4` **MEM:** `1` **SIZE:** `3` **BW/t:** `18` **Watts:** 13w  
 **Base Price:** $420 **Base Warranty:** 14.0 days   
 **Port Counts:** 3x `RJ45`  
 **WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
@@ -1867,7 +1883,7 @@ Receives and transmits to two floor above and below with beam point technology.
 Wall mounted wireless access point supporting routing  
 Handles up to 18 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: {power}W.  
+Power consumption: 13W.  
 Not rack mountable.  
   
   
@@ -1889,7 +1905,7 @@ Receives and transmits to one floor above and below with beam point technology.
   
   
 ## wbP S1 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 0w  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `18` **Watts:** 13w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  
 **WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +1 floors  
@@ -1899,7 +1915,7 @@ Receives and transmits to one floor above and below with beam point technology.
 Wall mounted wireless access point  
 Handles up to 18 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: {power}W.  
+Power consumption: 13W.  
 Not rack mountable.  
   
   
@@ -1921,7 +1937,7 @@ Receives and transmits wirelessly to two floor above and below with beam point t
   
   
 ## wbP S2 (Wall)<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2 (Wall).webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2 (Wall).webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 0w  
+**CPU:** `2` **MEM:** `1` **SIZE:** `2` **BW/t:** `15` **Watts:** 13w  
 **Base Price:** $220 **Base Warranty:** 7.0 days   
 **Port Counts:** 1x `RJ45`  
 **WiFi Reach:** 1000px <span style="color:silver;font-size:85%%;white-space:nowrap;">and</span> +2 floors  
@@ -1931,7 +1947,7 @@ Receives and transmits wirelessly to two floor above and below with beam point t
 Wall mounted wireless access point  
 Handles up to 15 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: {power}W.  
+Power consumption: 13W.  
 Not rack mountable.  
   
   
