@@ -6,7 +6,7 @@ permalink: /data/users
 
 # Users
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.3
+GENERATED FOR TNI VERSION 0.14.4
 
 - TOC
 {:toc}
@@ -4867,4 +4867,24 @@ They stick to familiar websites unless better options appear.
   **Max Acceptable PPU:** 1.1  
   **<span style="color:PapayaWhip;">Consumes:</span>** 1 `stream-voice` <span style="color:gray;font-size:85%;white-space:nowrap;">(ALL_OR_NOTHING)</span>  
   **Unlocks:** [voip-server](programs.md/#voip-server)  
+  
+  
+## Chatter Gateway  
+**Grace Days:** 1  
+**Online Times:** 00:00 to 24:00 <span style="color:gray;font-size:85%;white-space:nowrap;">(100% of the time)</span>  
+  
+**Description:** chatter hive gatewaty  
+  
+**Unlocks:** [chatter-portal](programs.md/#chatter-portal), [chatter-db](programs.md/#chatter-db), [chatter-db-journal](programs.md/#chatter-db-journal), [chatter-replica](programs.md/#chatter-replica), [chatter-cache](programs.md/#chatter-cache), [dns-lite](programs.md/#dns-lite), [padu_v1](programs.md/#padu_v1), [dns-server](programs.md/#dns-server)  
+  
+**Behaviors:**  
+- <span style="color:Yellow;">Use:</span> **** 100% @ [`tcp/80`](traffic_types.md/#tcp80) for <span style="color:Salmon;">1</span>bw <span style="color:gray;font-size:85%;white-space:nowrap;">(random providers)</span>  
+  **Satiety on Consume:** for producer <span style="color:YellowGreen;">1</span>, for user <span style="color:YellowGreen;">1</span>  
+  **Max Acceptable PPU:** 1.1  
+  **<span style="color:PapayaWhip;">Consumes:</span>** 1 `post-instant-messages` <span style="color:gray;font-size:85%;white-space:nowrap;">(ALL_OR_NOTHING)</span>  
+  **<span style="color:DarkKhaki;">Produces:</span>** 1 `store-chat-history` <span style="color:Coral;font-size:85%;white-space:nowrap;">on destination device</span> <span style="color:gray;font-size:85%;white-space:nowrap;">(limited by TARGET_TOTAL_MEM)</span>  
+- <span style="color:Yellow;">Use:</span> **** 100% @ [`tcp/80`](traffic_types.md/#tcp80) for <span style="color:Salmon;">1</span>bw <span style="color:gray;font-size:85%;white-space:nowrap;">(random providers)</span>  
+  **Satiety on Consume:** for producer <span style="color:YellowGreen;">1</span>, for user <span style="color:YellowGreen;">1</span>  
+  **Max Acceptable PPU:** 1.1  
+  **<span style="color:PapayaWhip;">Consumes:</span>** 1 `read-instant-messages` <span style="color:gray;font-size:85%;white-space:nowrap;">(ALL_OR_NOTHING)</span>  
   

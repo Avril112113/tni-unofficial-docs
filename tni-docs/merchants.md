@@ -6,7 +6,7 @@ permalink: /data/merchants
 
 # Merchants
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.3
+GENERATED FOR TNI VERSION 0.14.4
 
 - TOC
 {:toc}
@@ -220,21 +220,33 @@ We're listing our mobility racks (a.k.a. trolleys) and whiteboard here on the DM
    Mountable on 930px racks.  
 - **Rack Bracket 2U (630px)**  
   **Listing Starts** day 0  
-  **Price:** $50  
+  **Price:** $25  
   **Description:**  
    Mount 2U 500px device in a 630px rack.  
    Mountable on 630px racks.  
+- **Rack Bracket 4U (630px)**  
+  **Listing Starts** day 0  
+  **Price:** $35  
+  **Description:**  
+   Mount 4U 500px device in a 630px rack.  
+   Mountable on 630px racks.  
 - **Rack Bracket 2U (930px)**  
   **Listing Starts** day 0  
-  **Price:** $0  
+  **Price:** $25  
   **Description:**  
    Mounts 2U 630px device in a 930px rack.  
    Mountable on 930px racks.  
 - **Rack Bracket 2U Dual (930px)**  
   **Listing Starts** day 0  
-  **Price:** $0  
+  **Price:** $25  
   **Description:**  
    Double mounts two 2U 500px devices in a 930px rack.  
+   Mountable on 930px racks.  
+- **Rack Bracket 4U Dual (930px)**  
+  **Listing Starts** day 0  
+  **Price:** $35  
+  **Description:**  
+   Double mounts two 4U 500px devices in a 930px rack.  
    Mountable on 930px racks.  
 - **Whiteboard**  
   **Listing Starts** day 0  
@@ -1108,7 +1120,7 @@ Be careful when using them.
    Specs: 24 CPU, 16 memory and 8 storage.  
    Handles up to 92 traversals per tick.  
    CPU cycles 1 tick every 2.0 seconds.  
-   Power consumption: 3123W.  
+   Power consumption: 1355W.  
    Mountable on 930px racks.  
    Provides Decentro transaction verification to the p2p currency network.  
      

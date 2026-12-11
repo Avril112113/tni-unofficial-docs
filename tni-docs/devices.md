@@ -6,7 +6,7 @@ permalink: /data/devices
 
 # Devices
 {: .no_toc }
-GENERATED FOR TNI VERSION 0.14.3
+GENERATED FOR TNI VERSION 0.14.4
 
 - TOC
 {:toc}
@@ -847,7 +847,7 @@ Cheaper than retail. Draws three times the power.
   
   
 ## Free Babel Rig<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" style="max-height: 25vh;" /></wa-tooltip>  
-**CPU:** `24` **MEM:** `16` **SIZE:** `8` **BW/t:** `92` **Watts:** 3123w  
+**CPU:** `24` **MEM:** `16` **SIZE:** `8` **BW/t:** `92` **Watts:** 1355w  
 **Base Price:** $650 **Base Warranty:** 14.0 days   
 **Port Counts:** 1x `RJ45`, 1x `FIBER_OPTIC_SC`, 1x `B_3PIN`  
 **Hardware Class:** `DECENTRO_RIGS`  
@@ -858,7 +858,7 @@ Decentro mining rig.
 Specs: 24 CPU, 16 memory and 8 storage.  
 Handles up to 92 traversals per tick.  
 CPU cycles 1 tick every 2.0 seconds.  
-Power consumption: 3123W.  
+Power consumption: 1355W.  
 Mountable on 930px racks.  
 Provides Decentro transaction verification to the p2p currency network.  
   
