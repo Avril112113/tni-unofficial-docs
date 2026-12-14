@@ -26,3 +26,26 @@ html {
 html.smooth-scroll {
     scroll-behavior: smooth;
 }
+
+
+.device-time-table {
+    font-size: 0.85rem;
+    line-height: 1;
+
+    th, td {
+        border-collapse: collapse;
+        padding: 8px;
+        text-align: left;
+    }
+    td:first-child,
+    th:first-child {
+        text-align: right;
+    }
+    tr {
+        border-bottom: 1px solid #888;
+    }
+    tr:hover {
+        background-color: rgba(136, 136, 136, 0.25);
+    }
+}
+

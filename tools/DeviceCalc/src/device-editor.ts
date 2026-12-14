@@ -598,7 +598,7 @@ export class DeviceEditor extends LitElement {
 							`}
 							<!-- <p class="some-text"><span class="some-title">Price</span><br>$${total_price}</p> -->
 							<p class="some-text"><span class="some-title">Warranty</span><br>${warranty} days</p>
-							<p class="some-text"><span class="some-title">Wattage</span><br>${device.power_controller?.charge_rate ?? "?"}w</p>
+							<p class="some-text"><span class="some-title">Wattage</span><br>${device.logic_controller ? device.logic_controller.power_load+2 : "?"}w</p>
 							<p class="some-text"><span class="some-title">Bandwidth</span><br>${logic_controller.installed_nbw}/tick</p>
 							<p class="some-text"><span class="some-title">Mount Type</span><br>${device.mount_type}</p>
 						</div>

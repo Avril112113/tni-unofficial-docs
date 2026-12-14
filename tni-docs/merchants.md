@@ -12,7 +12,7 @@ GENERATED FOR TNI VERSION 0.14.4
 {:toc}
 
 
-## AB compute Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
+## AB compute Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** 120%    
 **Warranty:** Base warranties.    
@@ -20,7 +20,7 @@ GENERATED FOR TNI VERSION 0.14.4
 At AB compute, we offer a variety of computing devices from different manufacturers at good prices. You need servers? AB compute got you covered.  
   
 **Listings:**    
-- **[MacroHard Boulder SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv)**  
+- **[MacroHard Boulder SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv)**  
   **Listing Starts** day 0  
   **Price:** $540 <span style="color:gray;font-size:85%;white-space:nowrap;">$90 above the base price of $450</span>  
   **Warranty:** 14 days  
@@ -33,7 +33,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    Suitable for small businesses.  
    14-day device warranty.  
-- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
+- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
   **Listing Starts** day 0  
   **Price:** $1020 <span style="color:gray;font-size:85%;white-space:nowrap;">$170 above the base price of $850</span>  
   **Warranty:** 14 days  
@@ -46,7 +46,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    High performance model.  
    14-day device warranty.  
-- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
+- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
   **Listing Starts** day 0  
   **Price:** $264 <span style="color:gray;font-size:85%;white-space:nowrap;">$44 above the base price of $220</span>  
   **Warranty:** 17 days  
@@ -58,7 +58,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Not rack mountable.  
    Uses DC power.  
    17-day device warranty.  
-- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
+- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
   **Listing Starts** day 0  
   **Price:** $1200 <span style="color:gray;font-size:85%;white-space:nowrap;">$200 above the base price of $1000</span>  
   **Warranty:** 21 days  
@@ -66,7 +66,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    2-port ethernet remote debugger.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
+- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
   **Listing Starts** day 0  
   **Price:** $2640 <span style="color:gray;font-size:85%;white-space:nowrap;">$440 above the base price of $2200</span>  
   **Warranty:** 35 days  
@@ -79,7 +79,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    The gazelle is a durable device that is designed to last long in high load conditions.  
    35-day device warranty.  
-- **[Dvergar<img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dvergar)**  
+- **[Dvergar<img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dvergar)**  
   **Listing Starts** day 0  
   **Price:** $1320 <span style="color:gray;font-size:85%;white-space:nowrap;">$220 above the base price of $1100</span>  
   **Warranty:** 7 days  
@@ -92,7 +92,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    Provides Decentro transaction verification to the p2p currency network.  
    7-day device warranty.  
-- **[DNS UDP/53 Load Tester<img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dns-udp53-load-tester)**  
+- **[DNS UDP/53 Load Tester<img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dns-udp53-load-tester)**  
   **Listing Starts** day 0  
   **Price:** $1200 <span style="color:gray;font-size:85%;white-space:nowrap;">$200 above the base price of $1000</span>  
   **Warranty:** 7 days  
@@ -102,7 +102,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    7-day device warranty.  
   
   
-## Avex Tech<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Avex Tech.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Avex Tech.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Avex Tech<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Avex Tech.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Avex Tech.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -110,7 +110,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
 At Avex, we build servers that grow with you. Whatever the workload, there is an Avex machine ready for the job.  
   
 **Listings:**    
-- **[Avex Sparrow<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Sparrow.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Sparrow.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-sparrow)**  
+- **[Avex Sparrow<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Sparrow.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Sparrow.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-sparrow)**  
   **Listing Starts** day 0  
   **Price:** $1100  
   **Warranty:** 14 days  
@@ -123,7 +123,7 @@ At Avex, we build servers that grow with you. Whatever the workload, there is an
    Mountable on 630px racks.  
    Compact and cost-efficient. Perfect for businesses in early deployment  
    14-day device warranty.  
-- **[Avex Starling<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Starling.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Starling.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-starling)**  
+- **[Avex Starling<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Starling.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Starling.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-starling)**  
   **Listing Starts** day 0  
   **Price:** $1150  
   **Warranty:** 14 days  
@@ -136,7 +136,7 @@ At Avex, we build servers that grow with you. Whatever the workload, there is an
    Mountable on 630px racks.  
    Balanced and dependable. Perfect for businesses in steady expansion.  
    14-day device warranty.  
-- **[Avex Swallow<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Swallow.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Swallow.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-swallow)**  
+- **[Avex Swallow<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Swallow.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Swallow.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-swallow)**  
   **Listing Starts** day 0  
   **Price:** $3000  
   **Warranty:** 21 days  
@@ -151,7 +151,7 @@ At Avex, we build servers that grow with you. Whatever the workload, there is an
      
    Spacious and efficient. Perfect for businesses with growing data needs.  
    21-day device warranty.  
-- **[Avex Skua<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Skua.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Skua.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-skua)**  
+- **[Avex Skua<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Skua.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Skua.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-skua)**  
   **Listing Starts** day 0  
   **Price:** $3000  
   **Warranty:** 21 days  
@@ -166,7 +166,7 @@ At Avex, we build servers that grow with you. Whatever the workload, there is an
      
    Powerful and responsive. Perfect for businesses with intensive operations.  
    21-day device warranty.  
-- **[Avex Secretary<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Secretary.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Secretary.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-secretary)**  
+- **[Avex Secretary<img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Secretary.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Avex Secretary.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#avex-secretary)**  
   **Listing Starts** day 0  
   **Price:** $5150  
   **Warranty:** 35 days  
@@ -183,7 +183,7 @@ At Avex, we build servers that grow with you. Whatever the workload, there is an
    35-day device warranty.  
   
   
-## Barracks and Son's<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Barracks and Son's.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Barracks and Son's.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Barracks and Son's<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Barracks and Son's.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Barracks and Son's.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 900s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -200,19 +200,19 @@ We're listing our mobility racks (a.k.a. trolleys) and whiteboard here on the DM
    A trolley to help with moving devices around the tower. Interior treated with anti-slip coating.  
      
    UPDATE: Due to metal shortages for floor constructions, The Secretariat has restricted our metal use quota. We apologies for any stocking delays.  
-- **[Mounting Shelf Piece R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R500.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r500)**  
+- **[Mounting Shelf Piece R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R500.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r500)**  
   **Listing Starts** day 0  
   **Price:** $10  
   **Description:**  
    Used as shelf piece of mounting racks  
    Mountable on 500px racks.  
-- **[Mounting Shelf Piece R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R630.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r630)**  
+- **[Mounting Shelf Piece R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R630.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r630)**  
   **Listing Starts** day 0  
   **Price:** $10  
   **Description:**  
    Used as shelf piece of mounting racks  
    Mountable on 630px racks.  
-- **[Mounting Shelf Piece R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R930.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r930)**  
+- **[Mounting Shelf Piece R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R930.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mounting Shelf Piece R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mounting-shelf-piece-r930)**  
   **Listing Starts** day 0  
   **Price:** $10  
   **Description:**  
@@ -255,7 +255,7 @@ We're listing our mobility racks (a.k.a. trolleys) and whiteboard here on the DM
    A whiteboard for drawing network diagrams.  
   
   
-## Blade Networking Inc.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Blade Networking Inc.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -263,7 +263,7 @@ We're listing our mobility racks (a.k.a. trolleys) and whiteboard here on the DM
 Blade Networking © offers high quality network switches in the tower. Your one-stop merchant for all your connectivity needs.  
   
 **Listings:**    
-- **[Blade5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade5)**  
+- **[Blade5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade5)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 7 days  
@@ -275,7 +275,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 500px racks.  
    Suitable for entry-level networks.  
    7-day device warranty.  
-- **[Blade10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade10)**  
+- **[Blade10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade10)**  
   **Listing Starts** day 1  
   **Price:** $230  
   **Warranty:** 7 days  
@@ -286,7 +286,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 8W.  
    Mountable on 500px racks.  
    7-day device warranty.  
-- **[Blade4<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade4)**  
+- **[Blade4<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade4)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 7 days  
@@ -297,7 +297,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 7W.  
    Mountable on 500px racks.  
    7-day device warranty.  
-- **[Blade-M8E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m8e)**  
+- **[Blade-M8E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m8e)**  
   **Listing Starts** day 0  
   **Price:** $475  
   **Warranty:** 14 days  
@@ -308,7 +308,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 25W.  
    Mountable on 630px racks.  
    14-day device warranty.  
-- **[Blade-M8F<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8F.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m8f)**  
+- **[Blade-M8F<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8F.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M8F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m8f)**  
   **Listing Starts** day 5  
   **Price:** $625  
   **Warranty:** 14 days  
@@ -319,7 +319,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 33W.  
    Mountable on 630px racks.  
    14-day device warranty.  
-- **[Blade-M44<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m44)**  
+- **[Blade-M44<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m44)**  
   **Listing Starts** day 5  
   **Price:** $650  
   **Warranty:** 14 days  
@@ -330,7 +330,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 28W.  
    Mountable on 630px racks.  
    14-day device warranty.  
-- **[Blade12<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade12)**  
+- **[Blade12<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade12)**  
   **Listing Starts** day 0  
   **Price:** $712  
   **Warranty:** 21 days  
@@ -341,7 +341,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 32W.  
    Mountable on 930px racks.  
    21-day device warranty.  
-- **[Blade66<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade66)**  
+- **[Blade66<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade66)**  
   **Listing Starts** day 0  
   **Price:** $466  
   **Warranty:** 14 days  
@@ -352,7 +352,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 12W.  
    Mountable on 930px racks.  
    14-day device warranty.  
-- **[Blade15<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade15)**  
+- **[Blade15<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade15)**  
   **Listing Starts** day 10  
   **Price:** $815  
   **Warranty:** 21 days  
@@ -364,7 +364,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    More ports at a cheaper price.  
    21-day device warranty.  
-- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
+- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
   **Listing Starts** day 10  
   **Price:** $1088  
   **Warranty:** 35 days  
@@ -376,7 +376,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    This device is well sought after in the second hand market.  
    35-day device warranty.  
-- **[Blade1515<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade1515)**  
+- **[Blade1515<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade1515)**  
   **Listing Starts** day 10  
   **Price:** $1815  
   **Warranty:** 30 days  
@@ -389,7 +389,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    Enterprise grade equipment.  
    30-day device warranty.  
-- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
+- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
   **Listing Starts** day 10  
   **Price:** $1630  
   **Warranty:** 28 days  
@@ -403,7 +403,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    28-day device warranty.  
   
   
-## Cabler's Union<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cabler's Union.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cabler's Union.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Cabler's Union<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cabler's Union.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cabler's Union.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 60s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -411,19 +411,19 @@ Blade Networking © offers high quality network switches in the tower. Your one-
 Cabler's Union is a nonprofit that runs the Cable NewsLetter. They also conduct research and development to improve the livelihood of cablers around the tall world.  
   
 **Listings:**    
-- **[Cable-O-Matic CAT5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic CAT5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic CAT5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-cat5)**  
+- **[Cable-O-Matic CAT5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic CAT5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic CAT5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-cat5)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Description:**  
    Reclaims patch and jumbled cables to create CAT5 spools  
    Stores up to 10000 length.  
-- **[Cable-O-Matic Fiber SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Fiber SC.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Fiber SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-fiber-sc)**  
+- **[Cable-O-Matic Fiber SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Fiber SC.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Fiber SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-fiber-sc)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Description:**  
    Reclaims patch and jumbled cables to create fiber optic spools  
    Stores up to 10000 length.  
-- **[Cable-O-Matic Power UK-B<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Power UK-B.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Power UK-B.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-power-uk-b)**  
+- **[Cable-O-Matic Power UK-B<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Power UK-B.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cable-O-Matic Power UK-B.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cable-o-matic-power-uk-b)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Description:**  
@@ -453,67 +453,67 @@ Cabler's Union is a nonprofit that runs the Cable NewsLetter. They also conduct 
      
    Install cable trays with our cabling partner Barracks and Sons using their MobileOS application.  
    20000px of cable  
-- **[Punch-down Patch Panel R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r500)**  
+- **[Punch-down Patch Panel R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r500)**  
   **Listing Starts** day 0  
   **Price:** $45  
   **Description:**  
    Used with affixed cables with cable trays. 10 RJ45 keystone jacks.  
    Mountable on 500px racks.  
-- **[Punch-down Patch Panel R500 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500 SC.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r500-sc)**  
+- **[Punch-down Patch Panel R500 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500 SC.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R500 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r500-sc)**  
   **Listing Starts** day 0  
   **Price:** $70  
   **Description:**  
    Used with affixed cables with cable trays. 10 fiber SC keystone jacks.  
    Mountable on 500px racks.  
-- **[Modular Punch-down Patch Panel R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R500.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r500)**  
+- **[Modular Punch-down Patch Panel R500<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R500.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R500.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r500)**  
   **Listing Starts** day 0  
   **Price:** $30  
   **Description:**  
    Used with affixed cables with cable trays. 10 empty holes for RJ45 or SC keystones.  
    Mountable on 500px racks.  
-- **[RJ45 Keystone Jack<img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 Keystone Jack.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 Keystone Jack.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#rj45-keystone-jack)**  
+- **[RJ45 Keystone Jack<img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 Keystone Jack.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 Keystone Jack.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#rj45-keystone-jack)**  
   **Listing Starts** day 0  
   **Price:** $2  
   **Description:**  
    Compatible to punch-down patch panel.  
    Not rack mountable.  
-- **[Fiber Keystone Jack<img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber Keystone Jack.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber Keystone Jack.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#fiber-keystone-jack)**  
+- **[Fiber Keystone Jack<img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber Keystone Jack.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber Keystone Jack.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#fiber-keystone-jack)**  
   **Listing Starts** day 0  
   **Price:** $5  
   **Description:**  
    Compatible to punch-down patch panel.  
    Not rack mountable.  
-- **[Punch-down Patch Panel R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r630)**  
+- **[Punch-down Patch Panel R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r630)**  
   **Listing Starts** day 0  
   **Price:** $90  
   **Description:**  
    Used with affixed cables with cable trays. 15 RJ45 keystone jacks.  
    Mountable on 630px racks.  
-- **[Punch-down Patch Panel R630 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630 SC.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r630-sc)**  
+- **[Punch-down Patch Panel R630 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630 SC.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R630 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r630-sc)**  
   **Listing Starts** day 0  
   **Price:** $140  
   **Description:**  
    Used with affixed cables with cable trays. 15 fiber SC keystone jacks.  
    Mountable on 630px racks.  
-- **[Modular Punch-down Patch Panel R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R630.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r630)**  
+- **[Modular Punch-down Patch Panel R630<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R630.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R630.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r630)**  
   **Listing Starts** day 0  
   **Price:** $70  
   **Description:**  
    Used with affixed cables with cable trays. 15 empty holes for RJ45 or SC keystones.  
    Mountable on 630px racks.  
-- **[Punch-down Patch Panel R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r930)**  
+- **[Punch-down Patch Panel R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r930)**  
   **Listing Starts** day 0  
   **Price:** $180  
   **Description:**  
    Used with affixed cables with cable trays. 22 RJ45 keystone jacks.  
    Mountable on 930px racks.  
-- **[Punch-down Patch Panel R930 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930 SC.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r930-sc)**  
+- **[Punch-down Patch Panel R930 SC<img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930 SC.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Punch-down Patch Panel R930 SC.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#punch-down-patch-panel-r930-sc)**  
   **Listing Starts** day 0  
   **Price:** $220  
   **Description:**  
    Used with affixed cables with cable trays. 22 fiber SC keystone jacks.  
    Mountable on 930px racks.  
-- **[Modular Punch-down Patch Panel R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R930.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r930)**  
+- **[Modular Punch-down Patch Panel R930<img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R930.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Modular Punch-down Patch Panel R930.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#modular-punch-down-patch-panel-r930)**  
   **Listing Starts** day 0  
   **Price:** $155  
   **Description:**  
@@ -521,7 +521,7 @@ Cabler's Union is a nonprofit that runs the Cable NewsLetter. They also conduct 
    Mountable on 930px racks.  
   
   
-## Cereal Warez<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cereal Warez.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cereal Warez.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Cereal Warez<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cereal Warez.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cereal Warez.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 900s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -566,7 +566,7 @@ Get your USB drives pre-loaded with out-of-the-box software for local installati
    Generic USB which provisions the stored firmware for live-use while plugged in.  
   
   
-## Conduit Systems<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Conduit Systems<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -574,7 +574,7 @@ Get your USB drives pre-loaded with out-of-the-box software for local installati
 Official Conduit Systems DMarket store. Quality routers from the disco series and ether series.  
   
 **Listings:**    
-- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
+- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $220  
   **Warranty:** 17 days  
@@ -586,7 +586,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    17-day device warranty.  
-- **[Disco Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro)**  
+- **[Disco Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $600  
   **Warranty:** 14 days  
@@ -598,7 +598,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    Suitable for small businesses.  
    14-day device warranty.  
-- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
+- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $325  
   **Warranty:** 16 days  
@@ -610,7 +610,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises.  
    16-day device warranty.  
-- **[Disco Nano2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano2g)**  
+- **[Disco Nano2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $180  
   **Warranty:** 21 days  
@@ -622,7 +622,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    21-day device warranty.  
-- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
+- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $950  
   **Warranty:** 19 days  
@@ -634,7 +634,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    Improved performance and maximum throughput.  
    19-day device warranty.  
-- **[Disco Milli 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-2g)**  
+- **[Disco Milli 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $500  
   **Warranty:** 18 days  
@@ -646,7 +646,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises.  
    18-day device warranty.  
-- **[Disco Milli 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-3g)**  
+- **[Disco Milli 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-3g)**  
   **Listing Starts** day 15 **Until** day 27  
   **Price:** $800  
   **Warranty:** 21 days  
@@ -658,7 +658,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises. High-availability support.  
    21-day device warranty.  
-- **[Disco Nano3H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano3h)**  
+- **[Disco Nano3H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano3h)**  
   **Listing Starts** day 15  
   **Price:** $450  
   **Warranty:** 28 days  
@@ -670,7 +670,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    28-day device warranty.  
-- **[Disco Micro 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-3g)**  
+- **[Disco Micro 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-3g)**  
   **Listing Starts** day 15  
   **Price:** $1300  
   **Warranty:** 21 days  
@@ -682,7 +682,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    3rd generation edition. Supports high-availability setups.  
    21-day device warranty.  
-- **[Disco Milli 4G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-4g)**  
+- **[Disco Milli 4G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-4g)**  
   **Listing Starts** day 25  
   **Price:** $1150  
   **Warranty:** 25 days  
@@ -694,7 +694,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises. High-availability support.  
    25-day device warranty.  
-- **[Disco Kilo<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo)**  
+- **[Disco Kilo<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $1230  
   **Warranty:** 15 days  
@@ -706,7 +706,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 930px racks.  
    Allows VLAN subinterfaces.  
    15-day device warranty.  
-- **[Disco Kilo 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo-2g)**  
+- **[Disco Kilo 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo-2g)**  
   **Listing Starts** day 15 **Until** day 27  
   **Price:** $1500  
   **Warranty:** 22 days  
@@ -718,7 +718,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 930px racks.  
    Allows VLAN subinterfaces. Improved BW performance.  
    22-day device warranty.  
-- **[Disco Kilo 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 3G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo-3g)**  
+- **[Disco Kilo 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 3G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Kilo 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-kilo-3g)**  
   **Listing Starts** day 25  
   **Price:** $1950  
   **Warranty:** 29 days  
@@ -732,7 +732,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    29-day device warranty.  
   
   
-## Cortex Org.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cortex Org.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cortex Org.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Cortex Org.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cortex Org.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Cortex Org.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -742,7 +742,7 @@ Cortex builds servers for compute-heavy workloads.
 High CPU, high memory, minimal storage devices for sale.  
   
 **Listings:**    
-- **[Cortex 8<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-8)**  
+- **[Cortex 8<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 8.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-8)**  
   **Listing Starts** day 0  
   **Price:** $1250  
   **Warranty:** 28 days  
@@ -755,7 +755,7 @@ High CPU, high memory, minimal storage devices for sale.
    Mountable on 500px racks.  
    Suitable for light office use  
    28-day device warranty.  
-- **[Cortex Espresso<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex Espresso.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex Espresso.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-espresso)**  
+- **[Cortex Espresso<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex Espresso.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex Espresso.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-espresso)**  
   **Listing Starts** day 0  
   **Price:** $3050  
   **Warranty:** 28 days  
@@ -768,7 +768,7 @@ High CPU, high memory, minimal storage devices for sale.
    Mountable on 500px racks.  
    Suitable for data-heavy application.  
    28-day device warranty.  
-- **[Cortex 20<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 20.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 20.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-20)**  
+- **[Cortex 20<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 20.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 20.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-20)**  
   **Listing Starts** day 5  
   **Price:** $4050  
   **Warranty:** 35 days  
@@ -781,7 +781,7 @@ High CPU, high memory, minimal storage devices for sale.
    Mountable on 630px racks.  
    Suitable for medium teams.  
    35-day device warranty.  
-- **[Cortex 28<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 28.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 28.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-28)**  
+- **[Cortex 28<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 28.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cortex 28.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cortex-28)**  
   **Listing Starts** day 9  
   **Price:** $6900  
   **Warranty:** 35 days  
@@ -796,7 +796,7 @@ High CPU, high memory, minimal storage devices for sale.
    35-day device warranty.  
   
   
-## Data Liner Corp.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Data Liner Corp.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Data Liner Corp.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Data Liner Corp.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Data Liner Corp.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Data Liner Corp.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 60s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -804,7 +804,7 @@ High CPU, high memory, minimal storage devices for sale.
 Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun not intended) media converters and repeaters to transform and extend your physical lines in any way you want it.  
   
 **Listings:**    
-- **[Duplex 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 1C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-1c)**  
+- **[Duplex 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 1C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-1c)**  
   **Listing Starts** day 0  
   **Price:** $60  
   **Warranty:** 21 days  
@@ -815,7 +815,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 7W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Simplex 452F 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 1C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-452f-1c)**  
+- **[Simplex 452F 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 1C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-452f-1c)**  
   **Listing Starts** day 0  
   **Price:** $40  
   **Warranty:** 21 days  
@@ -826,7 +826,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 9W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Simplex SC245 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 1C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc245-1c)**  
+- **[Simplex SC245 1C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 1C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 1C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc245-1c)**  
   **Listing Starts** day 0  
   **Price:** $40  
   **Warranty:** 21 days  
@@ -837,7 +837,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 9W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Duplex 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 3C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-3c)**  
+- **[Duplex 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 3C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-3c)**  
   **Listing Starts** day 0  
   **Price:** $240  
   **Warranty:** 28 days  
@@ -848,7 +848,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 8W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Simplex 452F 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 3C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-452f-3c)**  
+- **[Simplex 452F 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 3C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex 452F 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-452f-3c)**  
   **Listing Starts** day 0  
   **Price:** $160  
   **Warranty:** 28 days  
@@ -859,7 +859,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 12W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Simplex SC245 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 3C.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc245-3c)**  
+- **[Simplex SC245 3C<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 3C.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC245 3C.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc245-3c)**  
   **Listing Starts** day 0  
   **Price:** $160  
   **Warranty:** 28 days  
@@ -870,7 +870,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 12W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Duplex SC 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 1R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-sc-1r)**  
+- **[Duplex SC 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 1R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-sc-1r)**  
   **Listing Starts** day 0  
   **Price:** $50  
   **Warranty:** 21 days  
@@ -881,7 +881,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 8W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Duplex RJ45 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 1R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-rj45-1r)**  
+- **[Duplex RJ45 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 1R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-rj45-1r)**  
   **Listing Starts** day 0  
   **Price:** $50  
   **Warranty:** 21 days  
@@ -892,7 +892,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 6W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Simplex RJ45 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 1R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-rj45-1r)**  
+- **[Simplex RJ45 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 1R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-rj45-1r)**  
   **Listing Starts** day 0  
   **Price:** $30  
   **Warranty:** 21 days  
@@ -903,7 +903,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 7W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Simplex SC 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 1R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc-1r)**  
+- **[Simplex SC 1R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 1R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 1R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc-1r)**  
   **Listing Starts** day 0  
   **Price:** $30  
   **Warranty:** 21 days  
@@ -914,7 +914,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 11W.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Duplex RJ45 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 3R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-rj45-3r)**  
+- **[Duplex RJ45 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 3R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex RJ45 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-rj45-3r)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Warranty:** 28 days  
@@ -925,7 +925,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 7W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Duplex SC 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 3R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-sc-3r)**  
+- **[Duplex SC 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 3R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Duplex SC 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#duplex-sc-3r)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Warranty:** 28 days  
@@ -936,7 +936,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 10W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Simplex RJ45 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 3R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-rj45-3r)**  
+- **[Simplex RJ45 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 3R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex RJ45 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-rj45-3r)**  
   **Listing Starts** day 0  
   **Price:** $120  
   **Warranty:** 28 days  
@@ -947,7 +947,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    Power consumption: 9W.  
    Not rack mountable.  
    28-day device warranty.  
-- **[Simplex SC 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 3R.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc-3r)**  
+- **[Simplex SC 3R<img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 3R.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Simplex SC 3R.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#simplex-sc-3r)**  
   **Listing Starts** day 0  
   **Price:** $120  
   **Warranty:** 28 days  
@@ -960,7 +960,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
    28-day device warranty.  
   
   
-## Debugging Stuff<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Debugging Stuff.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Debugging Stuff.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Debugging Stuff<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Debugging Stuff.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Debugging Stuff.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -968,7 +968,7 @@ Welcome to Data Liner Corporation DMarket's store. We offer top of the line (pun
 Debugging shop.  
   
 **Listings:**    
-- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
+- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
   **Listing Starts** day 0  
   **Price:** $1000  
   **Warranty:** 21 days  
@@ -978,7 +978,7 @@ Debugging shop.
    21-day device warranty.  
   
   
-## Fortypoint Security<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Fortypoint Security.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Fortypoint Security.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Fortypoint Security<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Fortypoint Security.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Fortypoint Security.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 900s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -988,7 +988,7 @@ Consistently ranking in the leaders segment of the prestigious Partner's Magic C
 Fortypoint security is a subsidiary of Fortypoint global.  
   
 **Listings:**    
-- **[FireWatch ES4A<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch ES4A.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch ES4A.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-es4a)**  
+- **[FireWatch ES4A<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch ES4A.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch ES4A.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-es4a)**  
   **Listing Starts** day 0  
   **Price:** $550  
   **Warranty:** 19 days  
@@ -999,7 +999,7 @@ Fortypoint security is a subsidiary of Fortypoint global.
    Power consumption: 55W.  
    Mountable on 500px racks.  
    19-day device warranty.  
-- **[FireWatch CP4E<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-cp4e)**  
+- **[FireWatch CP4E<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-cp4e)**  
   **Listing Starts** day 0  
   **Price:** $1500  
   **Warranty:** 30 days  
@@ -1010,7 +1010,7 @@ Fortypoint security is a subsidiary of Fortypoint global.
    Power consumption: 163W.  
    Mountable on 500px racks.  
    30-day device warranty.  
-- **[FireWatch CP4EF<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4EF.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4EF.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-cp4ef)**  
+- **[FireWatch CP4EF<img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4EF.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/FireWatch CP4EF.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#firewatch-cp4ef)**  
   **Listing Starts** day 5  
   **Price:** $2000  
   **Warranty:** 30 days  
@@ -1021,7 +1021,7 @@ Fortypoint security is a subsidiary of Fortypoint global.
    Power consumption: 183W.  
    Mountable on 500px racks.  
    30-day device warranty.  
-- **[EthTapper<img src="{{ site.baseurl }}/tni-docs/assets/devices/EthTapper.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/EthTapper.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#ethtapper)**  
+- **[EthTapper<img src="{{ site.baseurl }}/tni-docs/assets/devices/EthTapper.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/EthTapper.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#ethtapper)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Warranty:** 21 days  
@@ -1037,7 +1037,7 @@ Fortypoint security is a subsidiary of Fortypoint global.
   **Price:** $399  
   **Description:**  
    When plugged into a powered-on device, the Data Wiper wipes all data on the device. Useful for factory-resetting devices.   
-- **[Bastion 5E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Bastion 5E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Bastion 5E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#bastion-5e)**  
+- **[Bastion 5E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Bastion 5E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Bastion 5E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#bastion-5e)**  
   **Listing Starts** day 5  
   **Price:** $3000  
   **Warranty:** 49 days  
@@ -1050,7 +1050,7 @@ Fortypoint security is a subsidiary of Fortypoint global.
    49-day device warranty.  
   
   
-## Free Babel<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Free Babel.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Free Babel.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Free Babel<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Free Babel.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Free Babel.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 600s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1060,7 +1060,7 @@ We built these for our own floors.
 Be careful when using them.  
   
 **Listings:**    
-- **[Debugger Eve<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Eve.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Eve.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-eve)**  
+- **[Debugger Eve<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Eve.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Eve.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-eve)**  
   **Listing Starts** day 0  
   **Price:** $500  
   **Warranty:** 21 days  
@@ -1074,7 +1074,7 @@ Be careful when using them.
   **Price:** $200  
   **Description:**  
    Ethernet to serial debug cable, 2000 pixels in length.  
-- **[Free Babel Boulder<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Boulder.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Boulder.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-boulder)**  
+- **[Free Babel Boulder<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Boulder.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Boulder.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-boulder)**  
   **Listing Starts** day 0  
   **Price:** $425  
   **Warranty:** 14 days  
@@ -1087,7 +1087,7 @@ Be careful when using them.
    Mountable on 500px racks.  
    Half the retail price. Draws three times the power.  
    14-day device warranty.  
-- **[Free Babel Blade<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Blade.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Blade.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-blade)**  
+- **[Free Babel Blade<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Blade.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Blade.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-blade)**  
   **Listing Starts** day 0  
   **Price:** $230  
   **Warranty:** 7 days  
@@ -1099,7 +1099,7 @@ Be careful when using them.
    Mountable on 500px racks.  
    More bandwidth than retail. Draws three times the power.  
    7-day device warranty.  
-- **[Free Babel Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Micro.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-micro)**  
+- **[Free Babel Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Micro.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-micro)**  
   **Listing Starts** day 0  
   **Price:** $950  
   **Warranty:** 21 days  
@@ -1111,7 +1111,7 @@ Be careful when using them.
    Mountable on 500px racks.  
    Cheaper than retail. Draws three times the power.  
    21-day device warranty.  
-- **[Free Babel Rig<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-rig)**  
+- **[Free Babel Rig<img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Free Babel Rig.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#free-babel-rig)**  
   **Listing Starts** day 0  
   **Price:** $650  
   **Warranty:** 14 days  
@@ -1128,7 +1128,7 @@ Be careful when using them.
    14-day device warranty.  
   
   
-## Golonys Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Golonys Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Golonys Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Golonys Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Golonys Ltd.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Golonys Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1136,7 +1136,7 @@ Be careful when using them.
 Golonys Ltd manages and operates a wide portfolio of IT devices tower-wide.  
   
 **Listings:**    
-- **[golonys-cinco<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-cinco.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-cinco.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-cinco)**  
+- **[golonys-cinco<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-cinco.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-cinco.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-cinco)**  
   **Listing Starts** day 0  
   **Price:** $400  
   **Warranty:** 16 days  
@@ -1149,7 +1149,7 @@ Golonys Ltd manages and operates a wide portfolio of IT devices tower-wide.
    Not rack mountable.  
    Comes with 5 SATA 3.5" expansion slots.  
    16-day device warranty.  
-- **[golonys-bloque<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-bloque.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-bloque.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-bloque)**  
+- **[golonys-bloque<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-bloque.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-bloque.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-bloque)**  
   **Listing Starts** day 0  
   **Price:** $525  
   **Warranty:** 16 days  
@@ -1164,7 +1164,7 @@ Golonys Ltd manages and operates a wide portfolio of IT devices tower-wide.
    Acts as a SAN target to provide remote storage over the network.  
    Requires a SAN initiator program on another device to mount its storage.  
    16-day device warranty.  
-- **[golonys-montable<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-montable.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-montable.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-montable)**  
+- **[golonys-montable<img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-montable.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/golonys-montable.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#golonys-montable)**  
   **Listing Starts** day 0  
   **Price:** $725  
   **Warranty:** 16 days  
@@ -1181,7 +1181,7 @@ Golonys Ltd manages and operates a wide portfolio of IT devices tower-wide.
    16-day device warranty.  
   
   
-## Interchange Compute Corporation<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Interchange Compute Corporation.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Interchange Compute Corporation.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Interchange Compute Corporation<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Interchange Compute Corporation.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Interchange Compute Corporation.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 60s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1189,7 +1189,7 @@ Golonys Ltd manages and operates a wide portfolio of IT devices tower-wide.
 Interchange Compute Corporation (ICC) manufactures the tall world's compute devices, ranging from homelab equipment to enterprise servers.   
   
 **Listings:**    
-- **[ICC1<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc1)**  
+- **[ICC1<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC1.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc1)**  
   **Listing Starts** day 0  
   **Price:** $160  
   **Warranty:** 8 days  
@@ -1202,7 +1202,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Mountable on 500px racks.  
    Homelab equipment.  
    8-day device warranty.  
-- **[ICC2<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc2)**  
+- **[ICC2<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc2)**  
   **Listing Starts** day 2  
   **Price:** $345  
   **Warranty:** 8 days  
@@ -1236,7 +1236,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Compatible with SATA3.5"  
    Provides extra 8 storage to attached devices.  
    Files moved onto it travel with the disk when it is unplugged.  
-- **[ICC Razor 8<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-8)**  
+- **[ICC Razor 8<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-8)**  
   **Listing Starts** day 2  
   **Price:** $1415  
   **Warranty:** 24 days  
@@ -1248,7 +1248,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Mountable on 930px racks.  
    Powers and networks up to 8 ICC modular computing units. Upgradable with removable CPU, memory and storage slots.  
    24-day device warranty.  
-- **[ICC Razor 8U<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8U.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8U.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-8u)**  
+- **[ICC Razor 8U<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8U.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 8U.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-8u)**  
   **Listing Starts** day 10  
   **Price:** $5700  
   **Warranty:** 24 days  
@@ -1260,7 +1260,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Mountable on 930px racks.  
    Powers and networks up to 8 ICC modular computing units. Upgradable with removable CPU, memory and storage slots.   
    24-day device warranty.  
-- **[ICC Razor 2U<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 2U.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 2U.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-2u)**  
+- **[ICC Razor 2U<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 2U.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Razor 2U.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-razor-2u)**  
   **Listing Starts** day 2  
   **Price:** $755  
   **Warranty:** 15 days  
@@ -1272,7 +1272,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Mountable on 630px racks.  
    Powers and networks up to 2 ICC modular computing units. Upgradable with removable CPU, memory and storage slots.  
    15-day device warranty.  
-- **[ICC10<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10)**  
+- **[ICC10<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10)**  
   **Listing Starts** day 2  
   **Price:** $120  
   **Warranty:** 14 days  
@@ -1284,7 +1284,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 43W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC10E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10e)**  
+- **[ICC10E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10e)**  
   **Listing Starts** day 2  
   **Price:** $220  
   **Warranty:** 14 days  
@@ -1296,7 +1296,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 49W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC10F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10F.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10f)**  
+- **[ICC10F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10F.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC10F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc10f)**  
   **Listing Starts** day 2  
   **Price:** $220  
   **Warranty:** 14 days  
@@ -1308,7 +1308,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 53W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC20<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20)**  
+- **[ICC20<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20)**  
   **Listing Starts** day 5  
   **Price:** $260  
   **Warranty:** 14 days  
@@ -1320,7 +1320,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 67W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC20E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20e)**  
+- **[ICC20E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20e)**  
   **Listing Starts** day 5  
   **Price:** $360  
   **Warranty:** 14 days  
@@ -1332,7 +1332,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 73W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC20F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20F.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20f)**  
+- **[ICC20F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20F.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC20F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc20f)**  
   **Listing Starts** day 5  
   **Price:** $360  
   **Warranty:** 14 days  
@@ -1344,7 +1344,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 79W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC30<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30)**  
+- **[ICC30<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30)**  
   **Listing Starts** day 10  
   **Price:** $740  
   **Warranty:** 14 days  
@@ -1356,7 +1356,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 166W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC30E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30e)**  
+- **[ICC30E<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30e)**  
   **Listing Starts** day 10  
   **Price:** $840  
   **Warranty:** 14 days  
@@ -1368,7 +1368,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 177W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC30F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30F.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30f)**  
+- **[ICC30F<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30F.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC30F.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc30f)**  
   **Listing Starts** day 10  
   **Price:** $840  
   **Warranty:** 14 days  
@@ -1380,19 +1380,19 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Power consumption: 186W.  
    Compatible with an ICC Razor bay  
    14-day device warranty.  
-- **[ICC CPU Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC CPU Slot.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC CPU Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-cpu-slot)**  
+- **[ICC CPU Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC CPU Slot.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC CPU Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-cpu-slot)**  
   **Listing Starts** day 2  
   **Price:** $30  
   **Description:**  
    CPU slot  
    Compatible with an ICC Razor bay  
-- **[ICC Memory Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Memory Slot.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Memory Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-memory-slot)**  
+- **[ICC Memory Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Memory Slot.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Memory Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-memory-slot)**  
   **Listing Starts** day 2  
   **Price:** $25  
   **Description:**  
    DRAM slot  
    Compatible with an ICC Razor bay  
-- **[ICC Storage Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Storage Slot.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Storage Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-storage-slot)**  
+- **[ICC Storage Slot<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Storage Slot.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Storage Slot.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-storage-slot)**  
   **Listing Starts** day 2  
   **Price:** $20  
   **Description:**  
@@ -1454,7 +1454,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    Compatible with DRAM slots.  
    Provides 8 extra memory to the attached device.  
    Draws 58W while the device is running.  
-- **[ICC Mouthpiece<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Mouthpiece.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Mouthpiece.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-mouthpiece)**  
+- **[ICC Mouthpiece<img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Mouthpiece.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/ICC Mouthpiece.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#icc-mouthpiece)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Warranty:** 14 days  
@@ -1468,7 +1468,7 @@ Interchange Compute Corporation (ICC) manufactures the tall world's compute devi
    14-day device warranty.  
   
   
-## Mr Cable<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Mr Cable<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 30s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1545,13 +1545,13 @@ Your trusted cabling merchant. Get all kinds of network and power cables here at
   **Price:** $60  
   **Description:**  
    SC double core glass fiber, 3000 pixels in length.  
-- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
+- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Cardboard Box<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cardboard-box)**  
+- **[Cardboard Box<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cardboard-box)**  
   **Listing Starts** day 0  
   **Price:** $10  
   **Description:**  
@@ -1559,7 +1559,7 @@ Your trusted cabling merchant. Get all kinds of network and power cables here at
    Not rack mountable.  
   
   
-## Refurb Hut<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Refurb Hut.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Refurb Hut.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Refurb Hut<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Refurb Hut.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Refurb Hut.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 60s    
 **Price:** 30%    
 **Warranty:** 0% and +3 days    
@@ -1567,7 +1567,7 @@ Your trusted cabling merchant. Get all kinds of network and power cables here at
 Cheap refurbished boxes for sale. No warranties!  
   
 **Listings:**    
-- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
+- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
   **Listing Starts** day 0  
   **Price:** $285 <span style="color:gray;font-size:85%;white-space:nowrap;">$665 under the base price of $950</span>  
   **Warranty:** 3 days  
@@ -1579,7 +1579,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 500px racks.  
    Improved performance and maximum throughput.  
    3-day device warranty.  
-- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
+- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
   **Listing Starts** day 0  
   **Price:** $255 <span style="color:gray;font-size:85%;white-space:nowrap;">$595 under the base price of $850</span>  
   **Warranty:** 3 days  
@@ -1592,7 +1592,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 500px racks.  
    High performance model.  
    3-day device warranty.  
-- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
+- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
   **Listing Starts** day 0  
   **Price:** $326 <span style="color:gray;font-size:85%;white-space:nowrap;">$762 under the base price of $1088</span>  
   **Warranty:** 3 days  
@@ -1604,7 +1604,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 930px racks.  
    This device is well sought after in the second hand market.  
    3-day device warranty.  
-- **[Savannah Meerkat<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-meerkat)**  
+- **[Savannah Meerkat<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-meerkat)**  
   **Listing Starts** day 0  
   **Price:** $285 <span style="color:gray;font-size:85%;white-space:nowrap;">$665 under the base price of $950</span>  
   **Warranty:** 3 days  
@@ -1617,7 +1617,7 @@ Cheap refurbished boxes for sale. No warranties!
    Not rack mountable.  
    Scalable compute.  
    3-day device warranty.  
-- **[MacroHard Megalith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-megalith-srv)**  
+- **[MacroHard Megalith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-megalith-srv)**  
   **Listing Starts** day 0  
   **Price:** $1140 <span style="color:gray;font-size:85%;white-space:nowrap;">$2660 under the base price of $3800</span>  
   **Warranty:** 3 days  
@@ -1630,7 +1630,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 930px racks.  
    Comes with 6 SATA 3.5" expansion slot.  
    3-day device warranty.  
-- **[Blade-M44<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m44)**  
+- **[Blade-M44<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade-M44.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade-m44)**  
   **Listing Starts** day 0  
   **Price:** $195 <span style="color:gray;font-size:85%;white-space:nowrap;">$455 under the base price of $650</span>  
   **Warranty:** 3 days  
@@ -1641,7 +1641,7 @@ Cheap refurbished boxes for sale. No warranties!
    Power consumption: 28W.  
    Mountable on 630px racks.  
    3-day device warranty.  
-- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
+- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
   **Listing Starts** day 0  
   **Price:** $489 <span style="color:gray;font-size:85%;white-space:nowrap;">$1141 under the base price of $1630</span>  
   **Warranty:** 3 days  
@@ -1653,7 +1653,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 930px racks.  
    Enterprise grade equipment. Consumes high power to support throughput.  
    3-day device warranty.  
-- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
+- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
   **Listing Starts** day 0  
   **Price:** $97 <span style="color:gray;font-size:85%;white-space:nowrap;">$228 under the base price of $325</span>  
   **Warranty:** 3 days  
@@ -1665,7 +1665,7 @@ Cheap refurbished boxes for sale. No warranties!
    Mountable on 630px racks.  
    Economical model for medium sized enterprises.  
    3-day device warranty.  
-- **[Zodianet Beam Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-beam-router)**  
+- **[Zodianet Beam Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-beam-router)**  
   **Listing Starts** day 0  
   **Price:** $1110 <span style="color:gray;font-size:85%;white-space:nowrap;">$2590 under the base price of $3700</span>  
   **Warranty:** 3 days  
@@ -1679,7 +1679,7 @@ Cheap refurbished boxes for sale. No warranties!
    3-day device warranty.  
   
   
-## Savannah Org.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Savannah Org.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Savannah Org.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Savannah Org.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Savannah Org.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Savannah Org.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1689,7 +1689,7 @@ The Savannah Organization has decades of experience building and manufacturing s
 As part of the Tower sustanability efforts, 10% of profits made by the organization is donated for wildlife preservation.  
   
 **Listings:**    
-- **[Savannah Meerkat<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-meerkat)**  
+- **[Savannah Meerkat<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Meerkat.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-meerkat)**  
   **Listing Starts** day 0  
   **Price:** $950  
   **Warranty:** 21 days  
@@ -1702,7 +1702,7 @@ As part of the Tower sustanability efforts, 10% of profits made by the organizat
    Not rack mountable.  
    Scalable compute.  
    21-day device warranty.  
-- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
+- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
   **Listing Starts** day 0  
   **Price:** $2200  
   **Warranty:** 35 days  
@@ -1715,7 +1715,7 @@ As part of the Tower sustanability efforts, 10% of profits made by the organizat
    Mountable on 500px racks.  
    The gazelle is a durable device that is designed to last long in high load conditions.  
    35-day device warranty.  
-- **[Savannah Aardvark<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Aardvark.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Aardvark.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-aardvark)**  
+- **[Savannah Aardvark<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Aardvark.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Aardvark.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-aardvark)**  
   **Listing Starts** day 0  
   **Price:** $4500  
   **Warranty:** 42 days  
@@ -1728,7 +1728,7 @@ As part of the Tower sustanability efforts, 10% of profits made by the organizat
    Mountable on 500px racks.  
    2 extensible SATA 3.5" slot.  
    42-day device warranty.  
-- **[Savannah Wildebeest<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Wildebeest.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Wildebeest.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-wildebeest)**  
+- **[Savannah Wildebeest<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Wildebeest.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Wildebeest.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-wildebeest)**  
   **Listing Starts** day 10  
   **Price:** $6800  
   **Warranty:** 49 days  
@@ -1743,7 +1743,7 @@ As part of the Tower sustanability efforts, 10% of profits made by the organizat
    49-day device warranty.  
   
   
-## Tenabolt Retail<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Tenabolt Retail<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1760,31 +1760,31 @@ Our power appliances are certified quality with good warrany coverage.
    Power cable, 1000 pixels in length.  
      
    AC power plug for various devices.  
-- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
+- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-5)**  
+- **[Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#surgable-tenabolt-expander-1-5)**  
+- **[Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#surgable-tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Description:**  
    Surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt Expander 1-10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-10)**  
+- **[Tenabolt Expander 1-10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-10)**  
   **Listing Starts** day 0  
   **Price:** $280  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt UPS2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2)**  
+- **[Tenabolt UPS2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2)**  
   **Listing Starts** day 0  
   **Price:** $750  
   **Warranty:** 28 days  
@@ -1793,7 +1793,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 200W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2e)**  
+- **[Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2e)**  
   **Listing Starts** day 0  
   **Price:** $2000  
   **Warranty:** 28 days  
@@ -1802,7 +1802,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 800W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Mountable Tenabolt UPS2H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2H.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-ups2h)**  
+- **[Mountable Tenabolt UPS2H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2H.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-ups2h)**  
   **Listing Starts** day 0  
   **Price:** $3650  
   **Warranty:** 28 days  
@@ -1811,7 +1811,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 1200W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS2X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2x)**  
+- **[Tenabolt UPS2X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2x)**  
   **Listing Starts** day 10  
   **Price:** $5000  
   **Warranty:** 28 days  
@@ -1820,7 +1820,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 1500W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3)**  
+- **[Tenabolt UPS3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3)**  
   **Listing Starts** day 15  
   **Price:** $9950  
   **Warranty:** 28 days  
@@ -1829,7 +1829,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 2850W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS3E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3e)**  
+- **[Tenabolt UPS3E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3e)**  
   **Listing Starts** day 15  
   **Price:** $15375  
   **Warranty:** 28 days  
@@ -1838,7 +1838,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 4100W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS3X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3X.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3x)**  
+- **[Tenabolt UPS3X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3X.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS3X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups3x)**  
   **Listing Starts** day 15  
   **Price:** $30810  
   **Warranty:** 35 days  
@@ -1847,7 +1847,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 7900W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    35-day device warranty.  
-- **[Tenabolt AVR2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-avr2)**  
+- **[Tenabolt AVR2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-avr2)**  
   **Listing Starts** day 0  
   **Price:** $150  
   **Warranty:** 28 days  
@@ -1856,49 +1856,49 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 400W loads.  
    Protects devices from being damaged by power surges.  
    28-day device warranty.  
-- **[Mountable Tenabolt Expander 1-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-3.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-3)**  
+- **[Mountable Tenabolt Expander 1-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-3.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-3)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 500px racks.  
-- **[Mountable Tenabolt Expander 2-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 2-3.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 2-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-2-3)**  
+- **[Mountable Tenabolt Expander 2-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 2-3.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 2-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-2-3)**  
   **Listing Starts** day 0  
   **Price:** $180  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 500px racks.  
-- **[Mountable Surgable Tenabolt Expander 2-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-2-3)**  
+- **[Mountable Surgable Tenabolt Expander 2-3<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 2-3.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-2-3)**  
   **Listing Starts** day 0  
   **Price:** $280  
   **Description:**  
    Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 500px racks.  
-- **[Mountable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-5)**  
+- **[Mountable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 630px racks.  
-- **[Mountable Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-5)**  
+- **[Mountable Surgable Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Description:**  
    Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 630px racks.  
-- **[Mountable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-7)**  
+- **[Mountable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-expander-1-7)**  
   **Listing Starts** day 0  
   **Price:** $200  
   **Description:**  
    Mountable power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 930px racks.  
-- **[Mountable Surgable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-7)**  
+- **[Mountable Surgable Tenabolt Expander 1-7<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Surgable Tenabolt Expander 1-7.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-surgable-tenabolt-expander-1-7)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Description:**  
    Mountable surge guarded power distribution strip. Used as power extension when wall sockets are limited.  
    Mountable on 930px racks.  
-- **[Mountable Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-ups2e)**  
+- **[Mountable Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Mountable Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#mountable-tenabolt-ups2e)**  
   **Listing Starts** day 0  
   **Price:** $2200  
   **Warranty:** 28 days  
@@ -1909,7 +1909,7 @@ Our power appliances are certified quality with good warrany coverage.
    28-day device warranty.  
   
   
-## Panopticon of Secretariat<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Panopticon of Secretariat.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Panopticon of Secretariat.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Panopticon of Secretariat<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Panopticon of Secretariat.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Panopticon of Secretariat.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 600s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -1919,7 +1919,7 @@ Essential network hardware for a better resident networking experience.
 Together we build towards new heights.  
   
 **Listings:**    
-- **[Panopticon Profiler<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Profiler.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Profiler.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-profiler)**  
+- **[Panopticon Profiler<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Profiler.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Profiler.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-profiler)**  
   **Listing Starts** day 0  
   **Price:** $350  
   **Warranty:** 28 days  
@@ -1928,7 +1928,7 @@ Together we build towards new heights.
    Mountable on 500px racks.  
    Must reach a network tap that is inspecting user traffic.  
    28-day device warranty.  
-- **[Panopticon Cellblock<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Cellblock.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Cellblock.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-cellblock)**  
+- **[Panopticon Cellblock<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Cellblock.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Cellblock.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-cellblock)**  
   **Listing Starts** day 0  
   **Price:** $350  
   **Warranty:** 28 days  
@@ -1937,7 +1937,7 @@ Together we build towards new heights.
    Mountable on 500px racks.  
    Must reach a Panopticon Profiler over the network to receive user behavior data.  
    28-day device warranty.  
-- **[Panopticon Mouthpiece<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Mouthpiece.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Mouthpiece.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-mouthpiece)**  
+- **[Panopticon Mouthpiece<img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Mouthpiece.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Panopticon Mouthpiece.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#panopticon-mouthpiece)**  
   **Listing Starts** day 0  
   **Price:** $350  
   **Warranty:** 28 days  
@@ -1948,7 +1948,7 @@ Together we build towards new heights.
    28-day device warranty.  
   
   
-## The Server Shoppe<img src="{{ site.baseurl }}/tni-docs/assets/merchants/The Server Shoppe.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/The Server Shoppe.png" style="max-height: 25vh;" /></wa-tooltip>  
+## The Server Shoppe<img src="{{ site.baseurl }}/tni-docs/assets/merchants/The Server Shoppe.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/The Server Shoppe.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** 125%    
 **Warranty:** Base warranties.    
@@ -1956,7 +1956,7 @@ Together we build towards new heights.
 The Server Shoppe is your authorized distributor for Macrohard products.  
   
 **Listings:**    
-- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
+- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
   **Listing Starts** day 0  
   **Price:** $1062 <span style="color:gray;font-size:85%;white-space:nowrap;">$212 above the base price of $850</span>  
   **Warranty:** 14 days  
@@ -1969,7 +1969,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 500px racks.  
    High performance model.  
    14-day device warranty.  
-- **[MacroHard Boulder++ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder++ SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder++ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-1)**  
+- **[MacroHard Boulder++ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder++ SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder++ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-1)**  
   **Listing Starts** day 5  
   **Price:** $1750 <span style="color:gray;font-size:85%;white-space:nowrap;">$350 above the base price of $1400</span>  
   **Warranty:** 14 days  
@@ -1982,7 +1982,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 500px racks.  
    High performance model with extra bandwidth.  
    14-day device warranty.  
-- **[MacroHard Monolith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Monolith SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Monolith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-monolith-srv)**  
+- **[MacroHard Monolith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Monolith SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Monolith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-monolith-srv)**  
   **Listing Starts** day 0  
   **Price:** $2100 <span style="color:gray;font-size:85%;white-space:nowrap;">$420 above the base price of $1680</span>  
   **Warranty:** 14 days  
@@ -1995,7 +1995,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 500px racks.  
    Comes with 2 SATA 3.5" expansion slot  
    14-day device warranty.  
-- **[MacroHard Ledge Two SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Two SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Two SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-ledge-two-srv)**  
+- **[MacroHard Ledge Two SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Two SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Two SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-ledge-two-srv)**  
   **Listing Starts** day 0  
   **Price:** $2625 <span style="color:gray;font-size:85%;white-space:nowrap;">$525 above the base price of $2100</span>  
   **Warranty:** 21 days  
@@ -2008,7 +2008,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 500px racks.  
    Fiber enabled compute server.  
    21-day device warranty.  
-- **[MacroHard Ledge Three SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Three SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Three SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-ledge-three-srv)**  
+- **[MacroHard Ledge Three SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Three SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Ledge Three SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-ledge-three-srv)**  
   **Listing Starts** day 10  
   **Price:** $4000 <span style="color:gray;font-size:85%;white-space:nowrap;">$800 above the base price of $3200</span>  
   **Warranty:** 21 days  
@@ -2021,7 +2021,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 500px racks.  
    Fiber enabled compute server.  
    21-day device warranty.  
-- **[MacroHard Megalith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-megalith-srv)**  
+- **[MacroHard Megalith SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Megalith SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-megalith-srv)**  
   **Listing Starts** day 10  
   **Price:** $4750 <span style="color:gray;font-size:85%;white-space:nowrap;">$950 above the base price of $3800</span>  
   **Warranty:** 24 days  
@@ -2034,7 +2034,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    Mountable on 930px racks.  
    Comes with 6 SATA 3.5" expansion slot.  
    24-day device warranty.  
-- **[MacroHard NLB2<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard NLB2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard NLB2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-nlb2)**  
+- **[MacroHard NLB2<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard NLB2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard NLB2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-nlb2)**  
   **Listing Starts** day 5  
   **Price:** $437 <span style="color:gray;font-size:85%;white-space:nowrap;">$87 above the base price of $350</span>  
   **Warranty:** 17 days  
@@ -2048,7 +2048,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
    17-day device warranty.  
   
   
-## Tutortial AB compute Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Tutortial AB compute Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/AB compute Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** 120%    
 **Warranty:** Base warranties.    
@@ -2056,7 +2056,7 @@ The Server Shoppe is your authorized distributor for Macrohard products.
 At AB compute, we offer a variety of computing devices from different manufacturers at good prices. You need servers? AB compute got you covered.  
   
 **Listings:**    
-- **[MacroHard Boulder SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv)**  
+- **[MacroHard Boulder SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv)**  
   **Listing Starts** day 0  
   **Price:** $540 <span style="color:gray;font-size:85%;white-space:nowrap;">$90 above the base price of $450</span>  
   **Warranty:** 14 days  
@@ -2069,7 +2069,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    Suitable for small businesses.  
    14-day device warranty.  
-- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
+- **[MacroHard Boulder+ SRV<img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/MacroHard Boulder+ SRV.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#macrohard-boulder-srv-2)**  
   **Listing Starts** day 0  
   **Price:** $1020 <span style="color:gray;font-size:85%;white-space:nowrap;">$170 above the base price of $850</span>  
   **Warranty:** 14 days  
@@ -2082,7 +2082,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    High performance model.  
    14-day device warranty.  
-- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
+- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
   **Listing Starts** day 0  
   **Price:** $264 <span style="color:gray;font-size:85%;white-space:nowrap;">$44 above the base price of $220</span>  
   **Warranty:** 17 days  
@@ -2094,7 +2094,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Not rack mountable.  
    Uses DC power.  
    17-day device warranty.  
-- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
+- **[Debugger Alice<img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Debugger Alice.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#debugger-alice)**  
   **Listing Starts** day 0  
   **Price:** $1200 <span style="color:gray;font-size:85%;white-space:nowrap;">$200 above the base price of $1000</span>  
   **Warranty:** 21 days  
@@ -2102,7 +2102,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    2-port ethernet remote debugger.  
    Not rack mountable.  
    21-day device warranty.  
-- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
+- **[Savannah Gazelle<img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Savannah Gazelle.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#savannah-gazelle)**  
   **Listing Starts** day 0  
   **Price:** $2640 <span style="color:gray;font-size:85%;white-space:nowrap;">$440 above the base price of $2200</span>  
   **Warranty:** 35 days  
@@ -2115,7 +2115,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Mountable on 500px racks.  
    The gazelle is a durable device that is designed to last long in high load conditions.  
    35-day device warranty.  
-- **[Dvergar<img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dvergar)**  
+- **[Dvergar<img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Dvergar.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dvergar)**  
   **Listing Starts** day 0  
   **Price:** $1320 <span style="color:gray;font-size:85%;white-space:nowrap;">$220 above the base price of $1100</span>  
   **Warranty:** 7 days  
@@ -2128,7 +2128,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    Not rack mountable.  
    Provides Decentro transaction verification to the p2p currency network.  
    7-day device warranty.  
-- **[DNS UDP/53 Load Tester<img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dns-udp53-load-tester)**  
+- **[DNS UDP/53 Load Tester<img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/DNS UDP53 Load Tester.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#dns-udp53-load-tester)**  
   **Listing Starts** day 0  
   **Price:** $1200 <span style="color:gray;font-size:85%;white-space:nowrap;">$200 above the base price of $1000</span>  
   **Warranty:** 7 days  
@@ -2138,7 +2138,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
    7-day device warranty.  
   
   
-## Tutortial Blade Networking Inc.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Tutortial Blade Networking Inc.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Blade Networking Inc.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2146,7 +2146,7 @@ At AB compute, we offer a variety of computing devices from different manufactur
 Blade Networking © offers high quality network switches in the tower. Your one-stop merchant for all your connectivity needs.  
   
 **Listings:**    
-- **[Blade5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade5)**  
+- **[Blade5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade5)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 7 days  
@@ -2158,7 +2158,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 500px racks.  
    Suitable for entry-level networks.  
    7-day device warranty.  
-- **[Blade10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade10)**  
+- **[Blade10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade10)**  
   **Listing Starts** day 1  
   **Price:** $230  
   **Warranty:** 7 days  
@@ -2169,7 +2169,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 8W.  
    Mountable on 500px racks.  
    7-day device warranty.  
-- **[Blade4<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade4)**  
+- **[Blade4<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade4)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 7 days  
@@ -2180,7 +2180,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 7W.  
    Mountable on 500px racks.  
    7-day device warranty.  
-- **[Blade12<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade12)**  
+- **[Blade12<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade12)**  
   **Listing Starts** day 0  
   **Price:** $712  
   **Warranty:** 21 days  
@@ -2191,7 +2191,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 32W.  
    Mountable on 930px racks.  
    21-day device warranty.  
-- **[Blade66<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade66)**  
+- **[Blade66<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade66.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade66)**  
   **Listing Starts** day 0  
   **Price:** $466  
   **Warranty:** 14 days  
@@ -2202,7 +2202,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Power consumption: 12W.  
    Mountable on 930px racks.  
    14-day device warranty.  
-- **[Blade15<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade15)**  
+- **[Blade15<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade15.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade15)**  
   **Listing Starts** day 10  
   **Price:** $815  
   **Warranty:** 21 days  
@@ -2214,7 +2214,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    More ports at a cheaper price.  
    21-day device warranty.  
-- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
+- **[Blade88<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade88.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade88)**  
   **Listing Starts** day 10  
   **Price:** $1088  
   **Warranty:** 35 days  
@@ -2226,7 +2226,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    This device is well sought after in the second hand market.  
    35-day device warranty.  
-- **[Blade1515<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade1515)**  
+- **[Blade1515<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade1515.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade1515)**  
   **Listing Starts** day 10  
   **Price:** $1815  
   **Warranty:** 30 days  
@@ -2239,7 +2239,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    Mountable on 930px racks.  
    Enterprise grade equipment.  
    30-day device warranty.  
-- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
+- **[Blade30<img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Blade30.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#blade30)**  
   **Listing Starts** day 10  
   **Price:** $1630  
   **Warranty:** 28 days  
@@ -2253,7 +2253,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
    28-day device warranty.  
   
   
-## Tutortial Conduit Systems<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Tutortial Conduit Systems<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Conduit Systems.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2261,7 +2261,7 @@ Blade Networking © offers high quality network switches in the tower. Your one-
 Official Conduit Systems DMarket store. Quality routers from the disco series and ether series.  
   
 **Listings:**    
-- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
+- **[Disco Nano<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $220  
   **Warranty:** 17 days  
@@ -2273,7 +2273,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    17-day device warranty.  
-- **[Disco Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro)**  
+- **[Disco Micro<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $600  
   **Warranty:** 14 days  
@@ -2285,7 +2285,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    Suitable for small businesses.  
    14-day device warranty.  
-- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
+- **[Disco Milli<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli)**  
   **Listing Starts** day 0 **Until** day 7  
   **Price:** $325  
   **Warranty:** 16 days  
@@ -2297,7 +2297,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises.  
    16-day device warranty.  
-- **[Disco Nano2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano2g)**  
+- **[Disco Nano2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $180  
   **Warranty:** 21 days  
@@ -2309,7 +2309,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    21-day device warranty.  
-- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
+- **[Disco Micro 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $950  
   **Warranty:** 19 days  
@@ -2321,7 +2321,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    Improved performance and maximum throughput.  
    19-day device warranty.  
-- **[Disco Milli 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-2g)**  
+- **[Disco Milli 2G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 2G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-2g)**  
   **Listing Starts** day 5 **Until** day 17  
   **Price:** $500  
   **Warranty:** 18 days  
@@ -2333,7 +2333,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises.  
    18-day device warranty.  
-- **[Disco Milli 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-3g)**  
+- **[Disco Milli 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-3g)**  
   **Listing Starts** day 15 **Until** day 27  
   **Price:** $800  
   **Warranty:** 21 days  
@@ -2345,7 +2345,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 630px racks.  
    Economical model for medium sized enterprises. High-availability support.  
    21-day device warranty.  
-- **[Disco Nano3H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano3h)**  
+- **[Disco Nano3H<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Nano3H.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-nano3h)**  
   **Listing Starts** day 15  
   **Price:** $450  
   **Warranty:** 28 days  
@@ -2357,7 +2357,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Not rack mountable.  
    Uses DC power.  
    28-day device warranty.  
-- **[Disco Micro 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-3g)**  
+- **[Disco Micro 3G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Micro 3G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-micro-3g)**  
   **Listing Starts** day 15  
   **Price:** $1300  
   **Warranty:** 21 days  
@@ -2369,7 +2369,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    Mountable on 500px racks.  
    3rd generation edition. Supports high-availability setups.  
    21-day device warranty.  
-- **[Disco Milli 4G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-4g)**  
+- **[Disco Milli 4G<img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Disco Milli 4G.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#disco-milli-4g)**  
   **Listing Starts** day 25  
   **Price:** $1150  
   **Warranty:** 25 days  
@@ -2383,7 +2383,7 @@ Official Conduit Systems DMarket store. Quality routers from the disco series an
    25-day device warranty.  
   
   
-## Tutortial Mr Cable<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Tutortial Mr Cable<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Mr Cable.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 30s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2460,13 +2460,13 @@ Your trusted cabling merchant. Get all kinds of network and power cables here at
   **Price:** $60  
   **Description:**  
    SC double core glass fiber, 3000 pixels in length.  
-- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
+- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Cardboard Box<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cardboard-box)**  
+- **[Cardboard Box<img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Cardboard Box.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#cardboard-box)**  
   **Listing Starts** day 0  
   **Price:** $10  
   **Description:**  
@@ -2474,7 +2474,7 @@ Your trusted cabling merchant. Get all kinds of network and power cables here at
    Not rack mountable.  
   
   
-## Tutortial Tenabolt Retail<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Tutortial Tenabolt Retail<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Tenabolt Retail.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2491,25 +2491,25 @@ Our power appliances are certified quality with good warrany coverage.
    Power cable, 1000 pixels in length.  
      
    AC power plug for various devices.  
-- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
+- **[Tenabolt Expander 1-2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-2)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-5)**  
+- **[Tenabolt Expander 1-5<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-5)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt Expander 1-10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-10)**  
+- **[Tenabolt Expander 1-10<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt Expander 1-10.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-expander-1-10)**  
   **Listing Starts** day 0  
   **Price:** $280  
   **Description:**  
    Power distribution strip. Used as power extension when wall sockets are limited.  
    Not rack mountable.  
-- **[Tenabolt UPS2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2)**  
+- **[Tenabolt UPS2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2)**  
   **Listing Starts** day 0  
   **Price:** $750  
   **Warranty:** 28 days  
@@ -2518,7 +2518,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 200W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2e)**  
+- **[Tenabolt UPS2E<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2E.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2e)**  
   **Listing Starts** day 0  
   **Price:** $2000  
   **Warranty:** 28 days  
@@ -2527,7 +2527,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 800W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt UPS2X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2x)**  
+- **[Tenabolt UPS2X<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt UPS2X.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-ups2x)**  
   **Listing Starts** day 10  
   **Price:** $5000  
   **Warranty:** 28 days  
@@ -2536,7 +2536,7 @@ Our power appliances are certified quality with good warrany coverage.
    Supports up to 1500W loads.  
    Keeps devices functioning in the event of power outages/surges.  
    28-day device warranty.  
-- **[Tenabolt AVR2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-avr2)**  
+- **[Tenabolt AVR2<img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Tenabolt AVR2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#tenabolt-avr2)**  
   **Listing Starts** day 0  
   **Price:** $150  
   **Warranty:** 28 days  
@@ -2547,7 +2547,7 @@ Our power appliances are certified quality with good warrany coverage.
    28-day device warranty.  
   
   
-## Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Ubitoq Ltd.<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Ubitoq Ltd.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2555,7 +2555,7 @@ Our power appliances are certified quality with good warrany coverage.
 Ubitoq builds network devices with SFP ports and their modules. An one-stop merchant for your mixed media networking needs.  
   
 **Listings:**    
-- **[haS S5<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS S5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS S5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-s5)**  
+- **[haS S5<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS S5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS S5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-s5)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Warranty:** 14 days  
@@ -2567,7 +2567,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 500px racks.  
    Uses DC power.  
    14-day device warranty.  
-- **[haS R5<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS R5.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS R5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-r5)**  
+- **[haS R5<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS R5.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS R5.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-r5)**  
   **Listing Starts** day 0  
   **Price:** $320  
   **Warranty:** 17 days  
@@ -2579,7 +2579,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 500px racks.  
    Uses DC power.  
    17-day device warranty.  
-- **[haS vS8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs8)**  
+- **[haS vS8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs8)**  
   **Listing Starts** day 5  
   **Price:** $630  
   **Warranty:** 21 days  
@@ -2591,7 +2591,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 630px racks.  
    Supports VLAN port tagging.  
    21-day device warranty.  
-- **[haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr8)**  
+- **[haS vR8<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR8.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr8)**  
   **Listing Starts** day 5  
   **Price:** $1150  
   **Warranty:** 24 days  
@@ -2603,7 +2603,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 630px racks.  
    Allows VLAN subinterfaces.  
    24-day device warranty.  
-- **[haS vS16<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs16)**  
+- **[haS vS16<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vS16.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vs16)**  
   **Listing Starts** day 10  
   **Price:** $998  
   **Warranty:** 28 days  
@@ -2615,7 +2615,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 930px racks.  
    Supports VLAN port tagging.  
    28-day device warranty.  
-- **[haS vR12<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR12.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr12)**  
+- **[haS vR12<img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR12.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/haS vR12.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#has-vr12)**  
   **Listing Starts** day 15  
   **Price:** $1550  
   **Warranty:** 24 days  
@@ -2627,19 +2627,19 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Mountable on 930px racks.  
    Allows VLAN subinterfaces.  
    24-day device warranty.  
-- **[RJ45 SFP Module<img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 SFP Module.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 SFP Module.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#rj45-sfp-module)**  
+- **[RJ45 SFP Module<img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 SFP Module.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/RJ45 SFP Module.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#rj45-sfp-module)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Compatible with an SFP port and work as a rj45 port  
    Not rack mountable.  
-- **[Fiber SFP Module<img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber SFP Module.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber SFP Module.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#fiber-sfp-module)**  
+- **[Fiber SFP Module<img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber SFP Module.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Fiber SFP Module.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#fiber-sfp-module)**  
   **Listing Starts** day 0  
   **Price:** $20  
   **Description:**  
    Compatible with an SFP port to work as a fiber port  
    Not rack mountable.  
-- **[waP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-s1)**  
+- **[waP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-s1)**  
   **Listing Starts** day 0  
   **Price:** $220  
   **Warranty:** 14 days  
@@ -2658,7 +2658,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
   **Price:** $25  
   **Description:**  
    Connect to an access point's SSID in range. It transmits and receives on its own channel only.  
-- **[wdC c1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wdc-c1)**  
+- **[wdC c1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wdC c1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wdc-c1)**  
   **Listing Starts** day 0  
   **Price:** $100  
   **Warranty:** 14 days  
@@ -2669,7 +2669,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Power consumption: 13W.  
    Mountable on 500px racks.  
    14-day device warranty.  
-- **[waP R4<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-r4)**  
+- **[waP R4<img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/waP R4.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wap-r4)**  
   **Listing Starts** day 0  
   **Price:** $420  
   **Warranty:** 14 days  
@@ -2683,7 +2683,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Not rack mountable.  
    Wireless connectivity is blocked by dense rebar in the tower floor.  
    14-day device warranty.  
-- **[wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s1)**  
+- **[wbP S1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s1)**  
   **Listing Starts** day 0  
   **Price:** $750  
   **Warranty:** 14 days  
@@ -2695,7 +2695,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Not rack mountable.  
    Receives and transmits to one floor above and below with beam point technology.  
    14-day device warranty.  
-- **[wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s2)**  
+- **[wbP S2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP S2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-s2)**  
   **Listing Starts** day 0  
   **Price:** $1240  
   **Warranty:** 14 days  
@@ -2707,7 +2707,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Not rack mountable.  
    Receives and transmits wirelessly to two floor above and below with beam point technology.  
    14-day device warranty.  
-- **[wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r1)**  
+- **[wbP R1<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R1.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r1)**  
   **Listing Starts** day 0  
   **Price:** $820  
   **Warranty:** 14 days  
@@ -2721,7 +2721,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Not rack mountable.  
    Receives and transmits to one floor above and below with beam point technology.  
    14-day device warranty.  
-- **[wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r2)**  
+- **[wbP R2<img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/wbP R2.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#wbp-r2)**  
   **Listing Starts** day 0  
   **Price:** $1380  
   **Warranty:** 14 days  
@@ -2735,7 +2735,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    Not rack mountable.  
    Receives and transmits to two floor above and below with beam point technology.  
    14-day device warranty.  
-- **[Spectrum Analyzer<img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#spectrum-analyzer)**  
+- **[Spectrum Analyzer<img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Spectrum Analyzer.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#spectrum-analyzer)**  
   **Listing Starts** day 0  
   **Price:** $500  
   **Warranty:** 14 days  
@@ -2746,7 +2746,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
    14-day device warranty.  
   
   
-## Vision Grid<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Vision Grid.svg" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Vision Grid.svg" style="max-height: 25vh;" /></wa-tooltip>  
+## Vision Grid<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Vision Grid.svg" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Vision Grid.svg" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 60s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2754,7 +2754,7 @@ Ubitoq builds network devices with SFP ports and their modules. An one-stop merc
 Get real-time insights on your tower’s population with monitors built for data display and analysis.  
   
 **Listings:**    
-- **[Top Issue Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Top Issue Monitor.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Top Issue Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#top-issue-monitor)**  
+- **[Top Issue Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Top Issue Monitor.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Top Issue Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#top-issue-monitor)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Warranty:** 14 days  
@@ -2762,7 +2762,7 @@ Get real-time insights on your tower’s population with monitors built for data
    Extra monitor displaying top floor issues, available for sale.  
    Not rack mountable.  
    14-day device warranty.  
-- **[Visitor Stats Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Visitor Stats Monitor.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Visitor Stats Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#visitor-stats-monitor)**  
+- **[Visitor Stats Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Visitor Stats Monitor.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Visitor Stats Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#visitor-stats-monitor)**  
   **Listing Starts** day 0  
   **Price:** $300  
   **Warranty:** 14 days  
@@ -2770,7 +2770,7 @@ Get real-time insights on your tower’s population with monitors built for data
    Extra monitor displaying visitor count by domain name, available for sale.  
    Not rack mountable.  
    14-day device warranty.  
-- **[Satiety Stats Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Satiety Stats Monitor.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Satiety Stats Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#satiety-stats-monitor)**  
+- **[Satiety Stats Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Satiety Stats Monitor.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Satiety Stats Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#satiety-stats-monitor)**  
   **Listing Starts** day 0  
   **Price:** $500  
   **Warranty:** 14 days  
@@ -2778,7 +2778,7 @@ Get real-time insights on your tower’s population with monitors built for data
    Extra monitor displaying resident satiety levels, available for sale.  
    Not rack mountable.  
    14-day device warranty.  
-- **[Memento Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Memento Monitor.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Memento Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#memento-monitor)**  
+- **[Memento Monitor<img src="{{ site.baseurl }}/tni-docs/assets/devices/Memento Monitor.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Memento Monitor.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#memento-monitor)**  
   **Listing Starts** day 0  
   **Price:** $500  
   **Warranty:** 14 days  
@@ -2788,7 +2788,7 @@ Get real-time insights on your tower’s population with monitors built for data
    14-day device warranty.  
   
   
-## Zodiac Networks<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Zodiac Networks.png" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Zodiac Networks.png" style="max-height: 25vh;" /></wa-tooltip>  
+## Zodiac Networks<img src="{{ site.baseurl }}/tni-docs/assets/merchants/Zodiac Networks.png" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/merchants/Zodiac Networks.png" style="max-height: 25vh;" /></wa-tooltip>  
 **Restock:** FILL after 300s    
 **Price:** Base prices.    
 **Warranty:** Base warranties.    
@@ -2796,7 +2796,7 @@ Get real-time insights on your tower’s population with monitors built for data
 Zodiac Networks is a leading manufacturer of backbone high throughput routers.  
   
 **Listings:**    
-- **[Zodianet Spine Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Spine Router.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Spine Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-spine-router)**  
+- **[Zodianet Spine Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Spine Router.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Spine Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-spine-router)**  
   **Listing Starts** day 0 **Until** day 13  
   **Price:** $1200  
   **Warranty:** 14 days  
@@ -2808,7 +2808,7 @@ Zodiac Networks is a leading manufacturer of backbone high throughput routers.
    Mountable on 630px racks.  
    High bandwidth router for core networking.  
    14-day device warranty.  
-- **[Zodianet Beam Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" class="img-1em" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-beam-router)**  
+- **[Zodianet Beam Router<img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" class="img-1em tooltip-sibling" /><wa-tooltip style="--max-width: 90vw;"><img src="{{ site.baseurl }}/tni-docs/assets/devices/Zodianet Beam Router.webp" style="max-height: 25vh;" /></wa-tooltip>](devices.md/#zodianet-beam-router)**  
   **Listing Starts** day 10  
   **Price:** $3700  
   **Warranty:** 17 days  
