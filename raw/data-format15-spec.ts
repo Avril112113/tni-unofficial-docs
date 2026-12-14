@@ -547,6 +547,9 @@ export enum TniDeviceMountType {
 	R500 = 1,
 	R930 = 2,
 	R630 = 3,
+	BLADE_BAY = 4,
+	KEYSTONE_HOLE = 5,
+	SFP_SLOT = 6,
 }
 
 export enum TniTraversalProductTarget {
