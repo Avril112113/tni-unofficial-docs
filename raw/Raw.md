@@ -47,3 +47,4 @@ Any device ids beginning with `units/` are deprecated by the devs and are only f
 13. Fixed typo of `porposal_packs` to `proposal_packs`, Added program fields `TraversalCountUses` and `PanopMouthpiece` *(BREAKING)*
 14. Added device `WifiAccessPoint` and `WifiConfigurator`. *(non-breaking)*
 15. Added device `WifiInterfloorAccessPoint` and `WirelessWallInterfloorAccessPoint`. *(non-breaking)*
+16. Added device `visual_bounds`, `physical_bounds` and `mounting_areas`. Added socket `position` and `corners`. *(non-breaking)*
